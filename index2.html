@@ -1,0 +1,2295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anastasia Kalentiev · Spain Expert | Immigration & Expat Services Málaga</title>
+    <meta name="description" content="Anastasia Kalentiev — Licensed Administrative Manager with 20 years experience. Immigration, tax and relocation services for expats in Spain. EN / RU / ES.">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --night: #0a0e1a;
+            --night-2: #0f1520;
+            --night-3: #141c2b;
+            --night-4: #1a2336;
+            --gold: #d4af37;
+            --gold-light: #e5c77a;
+            --gold-dark: #b8941f;
+            --gold-glow: rgba(212, 175, 55, 0.15);
+            --gold-glow-strong: rgba(212, 175, 55, 0.3);
+            --cream: #f5f1e8;
+            --cream-dim: #d4cfc0;
+            --gray-100: #a8a296;
+            --gray-200: #7a7568;
+            --line: rgba(212, 175, 55, 0.15);
+            --line-strong: rgba(212, 175, 55, 0.3);
+            --border: rgba(245, 241, 232, 0.08);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background: var(--night);
+            color: var(--cream);
+            line-height: 1.6;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+            font-weight: 400;
+        }
+
+        .serif { font-family: 'Cormorant Garamond', serif; letter-spacing: -0.01em; }
+        .container { max-width: 1280px; margin: 0 auto; padding: 0 40px; }
+
+        .bg-ambient {
+            position: fixed; inset: 0; z-index: 0; pointer-events: none;
+            background:
+                radial-gradient(ellipse at 20% 10%, rgba(212, 175, 55, 0.06) 0%, transparent 50%),
+                radial-gradient(ellipse at 80% 90%, rgba(212, 175, 55, 0.04) 0%, transparent 50%),
+                var(--night);
+        }
+
+        header {
+            position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+            background: rgba(10, 14, 26, 0.7);
+            backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
+            border-bottom: 1px solid var(--line);
+            transition: all 0.3s ease;
+        }
+        header.scrolled { background: rgba(10, 14, 26, 0.95); border-bottom-color: var(--line-strong); }
+
+        .nav-wrapper { display: flex; justify-content: space-between; align-items: center; padding: 20px 0; }
+
+        .logo { display: flex; align-items: center; gap: 14px; text-decoration: none; }
+        .logo-mark {
+            width: 46px; height: 46px;
+            background: linear-gradient(135deg, var(--gold) 0%, var(--gold-dark) 100%);
+            border-radius: 10px;
+            display: flex; align-items: center; justify-content: center;
+            font-family: 'Cormorant Garamond', serif; font-weight: 700; font-size: 22px;
+            color: var(--night); letter-spacing: -0.02em;
+            box-shadow: 0 4px 16px rgba(212, 175, 55, 0.3);
+        }
+        .logo-text { display: flex; flex-direction: column; line-height: 1; }
+        .logo-text strong { font-family: 'Cormorant Garamond', serif; font-size: 19px; font-weight: 600; color: var(--cream); letter-spacing: -0.01em; }
+        .logo-text small { font-size: 10px; font-weight: 500; color: var(--gold); letter-spacing: 0.15em; text-transform: uppercase; margin-top: 4px; }
+
+        nav ul { display: flex; gap: 36px; list-style: none; }
+        nav a {
+            color: var(--cream-dim); text-decoration: none; font-size: 13px; font-weight: 500;
+            transition: color 0.2s; position: relative; letter-spacing: 0.02em;
+        }
+        nav a:hover { color: var(--gold); }
+        nav a::after { content: ''; position: absolute; bottom: -6px; left: 0; width: 0; height: 1px; background: var(--gold); transition: width 0.3s; }
+        nav a:hover::after { width: 100%; }
+
+        .nav-right { display: flex; gap: 12px; align-items: center; }
+
+        .lang-switcher {
+            display: flex; gap: 6px; margin-right: 12px; padding: 4px;
+            background: var(--night-3); border: 1px solid var(--line); border-radius: 8px;
+        }
+        .lang-btn {
+            padding: 6px 12px; background: transparent; border: none; border-radius: 6px;
+            font-size: 11px; font-weight: 600; color: var(--cream-dim); cursor: pointer;
+            transition: all 0.2s; letter-spacing: 0.08em;
+        }
+        .lang-btn:hover { color: var(--cream); }
+        .lang-btn.active { background: var(--gold); color: var(--night); }
+
+        .btn {
+            padding: 12px 26px; border-radius: 8px; font-size: 13px; font-weight: 600;
+            text-decoration: none; display: inline-flex; align-items: center; gap: 8px;
+            transition: all 0.3s; cursor: pointer; border: none; letter-spacing: 0.02em;
+        }
+        .btn-primary {
+            background: linear-gradient(135deg, var(--gold) 0%, var(--gold-dark) 100%);
+            color: var(--night); box-shadow: 0 4px 16px rgba(212, 175, 55, 0.25);
+        }
+        .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(212, 175, 55, 0.4); }
+        .btn-outline { background: transparent; color: var(--cream); border: 1px solid var(--line-strong); }
+        .btn-outline:hover { border-color: var(--gold); color: var(--gold); background: var(--gold-glow); }
+        .btn-ghost { background: var(--night-3); color: var(--cream); border: 1px solid var(--line); }
+        .btn-ghost:hover { background: var(--night-4); border-color: var(--line-strong); }
+
+        .hero { position: relative; min-height: 100vh; padding: 160px 0 100px; z-index: 2; overflow: hidden; }
+        .hero::before { content: ''; position: absolute; top: -50%; right: -20%; width: 800px; height: 800px; background: radial-gradient(circle, rgba(212, 175, 55, 0.08) 0%, transparent 60%); pointer-events: none; }
+        .hero::after { content: ''; position: absolute; bottom: -30%; left: -10%; width: 600px; height: 600px; background: radial-gradient(circle, rgba(212, 175, 55, 0.05) 0%, transparent 60%); pointer-events: none; }
+
+        .hero-grid { display: grid; grid-template-columns: 1.3fr 1fr; gap: 80px; align-items: center; position: relative; z-index: 2; }
+
+        .hero-eyebrow {
+            display: inline-flex; align-items: center; gap: 10px;
+            padding: 8px 16px; background: var(--gold-glow); border: 1px solid var(--line-strong);
+            border-radius: 24px; font-size: 11px; font-weight: 600; color: var(--gold);
+            margin-bottom: 28px; letter-spacing: 0.15em; text-transform: uppercase;
+        }
+        .hero-eyebrow::before {
+            content: ''; width: 6px; height: 6px; background: var(--gold); border-radius: 50%;
+            box-shadow: 0 0 12px var(--gold); animation: pulse 2s ease-in-out infinite;
+        }
+        @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.5; } }
+
+        .hero-name {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: clamp(3rem, 7vw, 5.5rem); font-weight: 500; line-height: 0.95;
+            color: var(--cream); margin-bottom: 20px; letter-spacing: -0.03em;
+        }
+        .hero-name .gold { color: var(--gold); font-style: italic; font-weight: 400; }
+        .hero-name .stroke { -webkit-text-stroke: 1px var(--cream); color: transparent; font-weight: 600; }
+
+        .hero-title {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: clamp(1.5rem, 2.5vw, 2rem); font-weight: 400; line-height: 1.2;
+            color: var(--cream-dim); margin-bottom: 28px; font-style: italic; letter-spacing: -0.01em;
+        }
+        .hero-title .gold { color: var(--gold); font-weight: 500; }
+
+        .hero-description { font-size: 16px; line-height: 1.75; color: var(--gray-100); margin-bottom: 36px; max-width: 540px; }
+        .hero-description strong { color: var(--cream); font-weight: 600; }
+
+        .hero-cta { display: flex; gap: 12px; margin-bottom: 48px; flex-wrap: wrap; }
+
+        .hero-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; padding-top: 32px; border-top: 1px solid var(--line); }
+        .stat { display: flex; flex-direction: column; gap: 4px; padding-right: 24px; border-right: 1px solid var(--line); }
+        .stat:last-child { border-right: none; padding-right: 0; }
+        .stat-number { font-family: 'Cormorant Garamond', serif; font-size: 38px; font-weight: 500; color: var(--gold); line-height: 1; letter-spacing: -0.02em; }
+        .stat-label { font-size: 11px; color: var(--gray-100); font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; }
+
+        .hero-visual { position: relative; }
+        .portrait-card {
+            background: linear-gradient(145deg, var(--night-3) 0%, var(--night-2) 100%);
+            border: 1px solid var(--line-strong); border-radius: 20px; padding: 40px;
+            position: relative; overflow: hidden;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5), 0 0 40px rgba(212, 175, 55, 0.08);
+        }
+        .portrait-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px; background: linear-gradient(90deg, transparent, var(--gold), transparent); }
+
+        .portrait-avatar {
+            width: 100%; aspect-ratio: 1;
+            background: linear-gradient(135deg, var(--night-4) 0%, var(--night-3) 100%);
+            border-radius: 16px; display: flex; align-items: center; justify-content: center;
+            margin-bottom: 28px; position: relative; overflow: hidden; border: 1px solid var(--line);
+        }
+        .portrait-avatar::before {
+            content: 'AK'; font-family: 'Cormorant Garamond', serif;
+            font-size: 140px; font-weight: 300; font-style: italic;
+            color: var(--gold); letter-spacing: -0.05em; opacity: 0.9;
+        }
+        .portrait-avatar::after { content: ''; position: absolute; inset: 0; background: radial-gradient(circle at 30% 30%, rgba(212, 175, 55, 0.15), transparent 60%); }
+
+        .portrait-info { text-align: center; }
+        .portrait-role { font-family: 'Cormorant Garamond', serif; font-size: 22px; font-weight: 500; color: var(--cream); margin-bottom: 8px; letter-spacing: -0.01em; }
+        .portrait-role em { color: var(--gold); font-style: italic; }
+        .portrait-subtitle { font-size: 12px; color: var(--gray-100); letter-spacing: 0.15em; text-transform: uppercase; font-weight: 500; margin-bottom: 20px; }
+
+        .portrait-badges { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; padding-top: 20px; border-top: 1px solid var(--line); }
+        .badge { padding: 6px 12px; background: var(--gold-glow); border: 1px solid var(--line-strong); border-radius: 6px; font-size: 11px; font-weight: 600; color: var(--gold); letter-spacing: 0.05em; }
+
+        .marquee { position: relative; z-index: 2; padding: 28px 0; background: var(--night-2); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); overflow: hidden; }
+        .marquee-track { display: flex; gap: 60px; white-space: nowrap; animation: scroll 50s linear infinite; }
+        @keyframes scroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+        .marquee-item {
+            font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 28px;
+            letter-spacing: -0.01em; color: var(--cream);
+            display: flex; align-items: center; gap: 60px; font-style: italic;
+        }
+        .marquee-item em { color: var(--gold); font-weight: 500; }
+        .marquee-item::after { content: '✦'; color: var(--gold); font-size: 16px; font-style: normal; }
+
+        .section { position: relative; z-index: 2; padding: 120px 0; }
+        .section.alt { background: var(--night-2); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+
+        .section-head { margin-bottom: 72px; max-width: 720px; }
+        .section-head.center { text-align: center; margin-left: auto; margin-right: auto; }
+
+        .section-num {
+            display: inline-flex; align-items: center; gap: 12px;
+            font-size: 11px; font-weight: 600; color: var(--gold);
+            letter-spacing: 0.2em; text-transform: uppercase; margin-bottom: 20px;
+        }
+        .section-num::before { content: ''; width: 32px; height: 1px; background: var(--gold); }
+        .section-head.center .section-num { justify-content: center; }
+
+        .section-title {
+            font-family: 'Cormorant Garamond', serif; font-weight: 500;
+            font-size: clamp(2rem, 5vw, 3.5rem); line-height: 1; letter-spacing: -0.025em;
+            color: var(--cream); margin-bottom: 20px;
+        }
+        .section-title em { color: var(--gold); font-style: italic; font-weight: 400; }
+        .section-sub { font-size: 17px; color: var(--gray-100); line-height: 1.7; max-width: 600px; }
+        .section-head.center .section-sub { margin: 0 auto; }
+
+        .about-grid { display: grid; grid-template-columns: 1fr 1.3fr; gap: 80px; align-items: start; }
+        .about-sticky { position: sticky; top: 120px; }
+
+        .about-portrait {
+            aspect-ratio: 3/4;
+            background: linear-gradient(145deg, var(--night-3) 0%, var(--night-4) 100%);
+            border: 1px solid var(--line-strong); border-radius: 16px;
+            position: relative; overflow: hidden; margin-bottom: 24px;
+        }
+        .about-portrait::before {
+            content: 'Anastasia'; position: absolute; top: 50%; left: 50%;
+            transform: translate(-50%, -50%); font-family: 'Cormorant Garamond', serif;
+            font-size: 120px; font-weight: 300; font-style: italic; color: var(--gold);
+            letter-spacing: -0.04em; opacity: 0.2; white-space: nowrap;
+        }
+        .about-portrait::after {
+            content: 'Kalentiev'; position: absolute; bottom: 30px; left: 30px;
+            font-family: 'Cormorant Garamond', serif; font-size: 48px; font-weight: 500;
+            color: var(--cream); letter-spacing: -0.02em; z-index: 2;
+        }
+        .about-portrait-glow { position: absolute; top: 20%; left: 20%; width: 60%; height: 60%; background: radial-gradient(circle, rgba(212, 175, 55, 0.2) 0%, transparent 60%); pointer-events: none; }
+
+        .about-meta { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+        .about-meta-item { padding: 20px; background: var(--night-3); }
+        .about-meta-label { font-size: 10px; color: var(--gray-100); letter-spacing: 0.15em; text-transform: uppercase; font-weight: 600; margin-bottom: 6px; }
+        .about-meta-value { font-family: 'Cormorant Garamond', serif; font-size: 18px; color: var(--cream); font-weight: 500; }
+        .about-meta-value .gold { color: var(--gold); }
+
+        .about-content h3 { font-family: 'Cormorant Garamond', serif; font-size: 36px; font-weight: 500; color: var(--cream); margin-bottom: 20px; line-height: 1.1; letter-spacing: -0.02em; }
+        .about-content h3 em { color: var(--gold); font-style: italic; }
+        .about-content > p { font-size: 16px; color: var(--gray-100); line-height: 1.75; margin-bottom: 24px; }
+
+        .about-quote { padding: 28px; background: linear-gradient(145deg, var(--night-3) 0%, var(--night-4) 100%); border-left: 3px solid var(--gold); border-radius: 12px; margin-bottom: 32px; position: relative; }
+        .about-quote::before { content: '"'; position: absolute; top: 10px; left: 20px; font-family: 'Cormorant Garamond', serif; font-size: 80px; color: var(--gold); opacity: 0.3; line-height: 1; }
+        .about-quote p { font-family: 'Cormorant Garamond', serif; font-size: 22px; font-style: italic; color: var(--cream); line-height: 1.4; padding-left: 20px; position: relative; z-index: 2; }
+        .about-quote cite { display: block; font-style: normal; font-family: 'Inter', sans-serif; font-size: 12px; color: var(--gold); letter-spacing: 0.1em; text-transform: uppercase; margin-top: 16px; padding-left: 20px; font-weight: 600; }
+
+        .about-values { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+        .about-value { padding: 24px; background: var(--night-3); border: 1px solid var(--line); border-radius: 12px; transition: all 0.3s; }
+        .about-value:hover { border-color: var(--line-strong); transform: translateY(-4px); box-shadow: 0 12px 32px rgba(0, 0, 0, 0.4); }
+        .about-value-num { font-family: 'Cormorant Garamond', serif; font-size: 32px; font-style: italic; color: var(--gold); font-weight: 400; margin-bottom: 10px; line-height: 1; }
+        .about-value h4 { font-family: 'Cormorant Garamond', serif; font-size: 20px; font-weight: 600; color: var(--cream); margin-bottom: 8px; letter-spacing: -0.01em; }
+        .about-value p { font-size: 13px; color: var(--gray-100); line-height: 1.6; }
+
+        .services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+        .service-card {
+            background: linear-gradient(145deg, var(--night-3) 0%, var(--night-2) 100%);
+            border: 1px solid var(--line); border-radius: 16px; padding: 36px 32px;
+            transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+            position: relative; overflow: hidden; min-height: 340px; display: flex; flex-direction: column;
+        }
+        .service-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px; background: linear-gradient(90deg, transparent, var(--gold), transparent); opacity: 0; transition: opacity 0.3s; }
+        .service-card:hover { border-color: var(--line-strong); transform: translateY(-6px); box-shadow: 0 24px 60px rgba(0, 0, 0, 0.4), 0 0 40px var(--gold-glow); }
+        .service-card:hover::before { opacity: 1; }
+        .service-card.featured { background: linear-gradient(145deg, var(--gold-dark) 0%, var(--gold) 100%); color: var(--night); border-color: var(--gold); grid-row: span 2; }
+        .service-card.featured:hover { box-shadow: 0 24px 60px rgba(212, 175, 55, 0.3); }
+        .service-card.featured::before { display: none; }
+
+        .service-icon {
+            width: 56px; height: 56px; background: var(--gold-glow);
+            border: 1px solid var(--line-strong); border-radius: 12px;
+            display: flex; align-items: center; justify-content: center;
+            font-size: 26px; margin-bottom: 24px; transition: all 0.3s; color: var(--gold);
+        }
+        .service-card:hover .service-icon { background: var(--gold); color: var(--night); transform: rotate(-6deg); }
+        .service-card.featured .service-icon { background: var(--night); color: var(--gold); border-color: var(--night); }
+
+        .service-num { font-size: 11px; color: var(--gray-200); letter-spacing: 0.15em; text-transform: uppercase; font-weight: 600; margin-bottom: 16px; }
+        .service-card.featured .service-num { color: var(--night); opacity: 0.6; }
+
+        .service-card h3 { font-family: 'Cormorant Garamond', serif; font-size: 26px; font-weight: 600; color: var(--cream); letter-spacing: -0.015em; margin-bottom: 12px; line-height: 1.1; }
+        .service-card.featured h3 { color: var(--night); }
+        .service-card p { font-size: 14px; color: var(--gray-100); line-height: 1.65; margin-bottom: 20px; flex-grow: 1; }
+        .service-card.featured p { color: var(--night); opacity: 0.75; }
+
+        .service-features { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; }
+        .service-features li { padding: 6px 12px; background: var(--gold-glow); border: 1px solid var(--line-strong); border-radius: 6px; font-size: 11px; color: var(--gold); font-weight: 500; letter-spacing: 0.05em; }
+        .service-card.featured .service-features li { background: var(--night); color: var(--gold); border-color: var(--night); }
+
+        .timeline-wrap { position: relative; max-width: 900px; margin: 0 auto; padding-left: 60px; }
+        .timeline-wrap::before { content: ''; position: absolute; left: 20px; top: 20px; bottom: 20px; width: 2px; background: linear-gradient(180deg, var(--gold) 0%, var(--gold-dark) 100%); }
+
+        .timeline-item { position: relative; padding: 32px 0; padding-left: 40px; }
+        .timeline-dot { position: absolute; left: -52px; top: 40px; width: 24px; height: 24px; background: var(--gold); border-radius: 50%; box-shadow: 0 0 0 6px var(--night-2), 0 0 20px var(--gold); z-index: 2; }
+        .timeline-step { display: inline-block; padding: 6px 14px; background: var(--gold); color: var(--night); border-radius: 6px; font-size: 11px; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; margin-bottom: 16px; }
+        .timeline-item h3 { font-family: 'Cormorant Garamond', serif; font-size: 28px; font-weight: 600; color: var(--cream); margin-bottom: 12px; letter-spacing: -0.015em; line-height: 1.1; }
+        .timeline-item p { font-size: 15px; color: var(--gray-100); line-height: 1.7; margin-bottom: 16px; max-width: 600px; }
+        .timeline-duration { display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; background: var(--gold-glow); border: 1px solid var(--line-strong); border-radius: 6px; font-size: 12px; font-weight: 500; color: var(--gold); letter-spacing: 0.05em; }
+
+        .testimonials-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+        .testimonial-card {
+            background: linear-gradient(145deg, var(--night-3) 0%, var(--night-2) 100%);
+            border: 1px solid var(--line); border-radius: 16px; padding: 36px 32px;
+            transition: all 0.3s; display: flex; flex-direction: column; min-height: 380px;
+        }
+        .testimonial-card:hover { border-color: var(--line-strong); transform: translateY(-4px); box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4); }
+        .testimonial-card.featured { background: linear-gradient(145deg, var(--gold-dark) 0%, var(--gold) 100%); color: var(--night); border-color: var(--gold); grid-column: span 2; min-height: auto; }
+
+        .testimonial-flag { font-size: 36px; line-height: 1; margin-bottom: 20px; filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.3)); }
+        .testimonial-text { font-family: 'Cormorant Garamond', serif; font-size: 18px; font-style: italic; color: var(--cream); line-height: 1.5; margin-bottom: 28px; flex-grow: 1; }
+        .testimonial-card.featured .testimonial-text { font-size: 22px; color: var(--night); }
+
+        .testimonial-author { display: flex; align-items: center; gap: 14px; padding-top: 20px; border-top: 1px solid var(--line); }
+        .testimonial-card.featured .testimonial-author { border-top-color: rgba(10, 14, 26, 0.2); }
+        .testimonial-avatar { width: 44px; height: 44px; background: var(--gold); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 18px; color: var(--night); font-style: italic; }
+        .testimonial-card.featured .testimonial-avatar { background: var(--night); color: var(--gold); }
+        .testimonial-name { font-size: 14px; font-weight: 600; color: var(--cream); margin-bottom: 2px; }
+        .testimonial-card.featured .testimonial-name { color: var(--night); }
+        .testimonial-role { font-size: 12px; color: var(--gold); letter-spacing: 0.05em; }
+        .testimonial-card.featured .testimonial-role { color: var(--night); opacity: 0.7; }
+
+        .languages-wrap { background: linear-gradient(145deg, var(--night-3) 0%, var(--night-2) 100%); border: 1px solid var(--line-strong); border-radius: 20px; padding: 60px; text-align: center; position: relative; overflow: hidden; }
+        .languages-wrap::before { content: ''; position: absolute; top: -50%; left: 50%; transform: translateX(-50%); width: 600px; height: 600px; background: radial-gradient(circle, var(--gold-glow) 0%, transparent 60%); pointer-events: none; }
+        .languages-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(2rem, 4vw, 3rem); font-weight: 500; color: var(--cream); margin-bottom: 20px; line-height: 1.1; letter-spacing: -0.02em; position: relative; z-index: 2; }
+        .languages-title em { color: var(--gold); font-style: italic; }
+        .languages-sub { font-size: 16px; color: var(--gray-100); margin-bottom: 48px; max-width: 600px; margin-left: auto; margin-right: auto; position: relative; z-index: 2; }
+        .languages-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; position: relative; z-index: 2; }
+        .language-card { background: var(--night-4); border: 1px solid var(--line); border-radius: 12px; padding: 32px 24px; transition: all 0.3s; }
+        .language-card:hover { border-color: var(--gold); transform: translateY(-4px); box-shadow: 0 12px 32px rgba(0, 0, 0, 0.3); }
+        .language-flag { font-size: 48px; margin-bottom: 16px; line-height: 1; }
+        .language-name { font-family: 'Cormorant Garamond', serif; font-size: 24px; font-weight: 600; color: var(--cream); margin-bottom: 4px; letter-spacing: -0.01em; }
+        .language-name em { color: var(--gold); font-style: italic; }
+        .language-native { font-size: 12px; color: var(--gray-100); letter-spacing: 0.1em; text-transform: uppercase; font-weight: 500; }
+
+        .calculator-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: start; }
+        .calculator-form { background: linear-gradient(145deg, var(--night-3) 0%, var(--night-2) 100%); border: 1px solid var(--line); border-radius: 16px; padding: 40px; }
+        .form-head { margin-bottom: 28px; }
+        .form-head h3 { font-family: 'Cormorant Garamond', serif; font-size: 26px; font-weight: 600; color: var(--cream); margin-bottom: 8px; letter-spacing: -0.015em; }
+        .form-head p { font-size: 14px; color: var(--gray-100); }
+
+        .form-group { margin-bottom: 20px; }
+        .form-label { display: block; font-size: 11px; font-weight: 600; color: var(--gold); letter-spacing: 0.15em; text-transform: uppercase; margin-bottom: 8px; }
+        .form-select, .form-input { width: 100%; padding: 14px 16px; background: var(--night-4); border: 1px solid var(--line); border-radius: 8px; color: var(--cream); font-size: 14px; font-family: inherit; transition: all 0.2s; }
+        .form-select:focus, .form-input:focus { outline: none; border-color: var(--gold); box-shadow: 0 0 0 3px var(--gold-glow); }
+        .form-select option { background: var(--night-3); color: var(--cream); }
+        .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+
+        .result-card { background: linear-gradient(145deg, var(--gold-dark) 0%, var(--gold) 100%); color: var(--night); padding: 40px; border-radius: 16px; margin-bottom: 24px; position: relative; overflow: hidden; }
+        .result-card::before { content: ''; position: absolute; top: -50%; right: -20%; width: 200px; height: 200px; background: radial-gradient(circle, rgba(10, 14, 26, 0.15), transparent 60%); pointer-events: none; }
+        .result-label { font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 700; color: var(--night); opacity: 0.6; margin-bottom: 8px; }
+        .result-value { font-family: 'Cormorant Garamond', serif; font-size: 64px; font-weight: 500; line-height: 1; margin-bottom: 12px; letter-spacing: -0.03em; color: var(--night); }
+        .result-note { font-size: 13px; color: var(--night); opacity: 0.75; line-height: 1.55; }
+        .result-features { list-style: none; background: var(--night-3); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+        .result-features li { padding: 16px 20px; font-size: 14px; color: var(--cream-dim); display: flex; align-items: center; gap: 12px; border-bottom: 1px solid var(--line); }
+        .result-features li:last-child { border-bottom: none; }
+        .result-features li::before { content: '✦'; color: var(--gold); font-weight: 700; font-size: 12px; }
+
+        .certifications-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+        .certification-item { background: linear-gradient(145deg, var(--night-3) 0%, var(--night-2) 100%); border: 1px solid var(--line); border-radius: 12px; padding: 32px 24px; text-align: center; transition: all 0.3s; }
+        .certification-item:hover { border-color: var(--gold); transform: translateY(-4px); box-shadow: 0 12px 32px rgba(0, 0, 0, 0.3); }
+        .certification-icon { width: 56px; height: 56px; background: var(--gold-glow); border: 1px solid var(--line-strong); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 26px; color: var(--gold); margin: 0 auto 16px; }
+        .certification-item:hover .certification-icon { background: var(--gold); color: var(--night); }
+        .certification-title { font-family: 'Cormorant Garamond', serif; font-size: 17px; font-weight: 600; color: var(--cream); margin-bottom: 6px; letter-spacing: -0.01em; }
+        .certification-text { font-size: 12px; color: var(--gray-100); line-height: 1.5; }
+
+        .faq-list { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 10px; }
+        .faq-item { background: var(--night-3); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; transition: all 0.3s; }
+        .faq-item:hover { border-color: var(--line-strong); }
+        .faq-item.active { background: linear-gradient(145deg, var(--night-3) 0%, var(--night-4) 100%); border-color: var(--gold); box-shadow: 0 12px 32px rgba(0, 0, 0, 0.3); }
+        .faq-q { padding: 24px 28px; display: flex; justify-content: space-between; align-items: center; gap: 24px; cursor: pointer; }
+        .faq-q-text { font-family: 'Cormorant Garamond', serif; font-size: 19px; font-weight: 500; color: var(--cream); flex-grow: 1; line-height: 1.3; letter-spacing: -0.01em; }
+        .faq-num { font-size: 11px; color: var(--gold); letter-spacing: 0.15em; font-weight: 600; flex-shrink: 0; }
+        .faq-toggle { width: 32px; height: 32px; border-radius: 50%; background: var(--gold-glow); border: 1px solid var(--line-strong); display: flex; align-items: center; justify-content: center; color: var(--gold); font-size: 18px; flex-shrink: 0; transition: all 0.3s; }
+        .faq-item.active .faq-toggle { background: var(--gold); color: var(--night); transform: rotate(45deg); }
+        .faq-a { max-height: 0; overflow: hidden; transition: max-height 0.4s ease, padding 0.4s ease; font-size: 15px; line-height: 1.7; color: var(--gray-100); }
+        .faq-item.active .faq-a { max-height: 400px; padding: 0 28px 24px 28px; }
+
+        .contact-wrap { background: linear-gradient(145deg, var(--night-3) 0%, var(--night-2) 100%); border: 1px solid var(--line-strong); border-radius: 24px; padding: 80px 60px; position: relative; overflow: hidden; }
+        .contact-wrap::before { content: ''; position: absolute; top: -30%; right: -10%; width: 500px; height: 500px; background: radial-gradient(circle, var(--gold-glow-strong) 0%, transparent 60%); pointer-events: none; }
+        .contact-wrap::after { content: ''; position: absolute; bottom: -30%; left: -10%; width: 500px; height: 500px; background: radial-gradient(circle, var(--gold-glow) 0%, transparent 60%); pointer-events: none; }
+        .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: start; position: relative; z-index: 2; }
+
+        .contact-info h2 { font-family: 'Cormorant Garamond', serif; font-size: clamp(2rem, 4vw, 3rem); font-weight: 500; color: var(--cream); margin-bottom: 20px; line-height: 1; letter-spacing: -0.02em; }
+        .contact-info h2 em { color: var(--gold); font-style: italic; }
+        .contact-info > p { font-size: 16px; color: var(--gray-100); line-height: 1.7; margin-bottom: 36px; }
+
+        .contact-methods { display: flex; flex-direction: column; gap: 12px; margin-bottom: 32px; }
+        .contact-method { display: flex; align-items: center; gap: 16px; padding: 20px; background: var(--night-4); border: 1px solid var(--line); border-radius: 12px; transition: all 0.3s; cursor: pointer; text-decoration: none; color: inherit; }
+        .contact-method:hover { border-color: var(--gold); transform: translateX(4px); background: var(--night-3); }
+        .contact-method-icon { width: 48px; height: 48px; background: var(--gold); border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 22px; color: var(--night); flex-shrink: 0; }
+        .contact-method-text h4 { font-size: 11px; font-weight: 600; color: var(--gold); letter-spacing: 0.15em; text-transform: uppercase; margin-bottom: 4px; }
+        .contact-method-text p { font-family: 'Cormorant Garamond', serif; font-size: 18px; color: var(--cream); font-weight: 500; margin: 0; }
+        .contact-method-text small { font-size: 12px; color: var(--gray-100); display: block; margin-top: 2px; }
+
+        .contact-cta-main { display: flex; gap: 12px; flex-wrap: wrap; }
+        .btn-whatsapp { background: #25d366; color: white; padding: 14px 28px; border-radius: 10px; font-size: 14px; font-weight: 600; text-decoration: none; display: inline-flex; align-items: center; gap: 10px; transition: all 0.3s; box-shadow: 0 4px 16px rgba(37, 211, 102, 0.3); }
+        .btn-whatsapp:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(37, 211, 102, 0.5); }
+
+        .contact-form { background: var(--night-4); border: 1px solid var(--line); border-radius: 16px; padding: 36px; }
+        .contact-form h3 { font-family: 'Cormorant Garamond', serif; font-size: 24px; font-weight: 600; color: var(--cream); margin-bottom: 8px; letter-spacing: -0.015em; }
+        .contact-form .form-sub { font-size: 13px; color: var(--gray-100); margin-bottom: 24px; }
+
+        footer { position: relative; z-index: 2; background: var(--night-2); color: var(--cream); padding: 100px 0 40px; border-top: 1px solid var(--line); margin-top: 120px; overflow: hidden; }
+        footer::before { content: 'Kalentiev'; position: absolute; top: 40px; left: -20px; right: -20px; font-family: 'Cormorant Garamond', serif; font-weight: 300; font-style: italic; font-size: clamp(6rem, 16vw, 14rem); line-height: 0.85; letter-spacing: -0.05em; color: rgba(212, 175, 55, 0.04); text-align: center; pointer-events: none; white-space: nowrap; }
+        .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 60px; padding-bottom: 60px; border-bottom: 1px solid var(--line); position: relative; z-index: 2; }
+        .footer-brand p { font-size: 14px; color: var(--gray-100); line-height: 1.7; margin-top: 16px; margin-bottom: 24px; max-width: 360px; }
+        .footer-brand .brand-name { font-family: 'Cormorant Garamond', serif; font-size: 28px; font-weight: 600; color: var(--cream); margin-bottom: 4px; letter-spacing: -0.02em; }
+        .footer-brand .brand-name em { color: var(--gold); font-style: italic; }
+        .footer-section h5 { font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); margin-bottom: 20px; font-weight: 600; }
+        .footer-section ul { list-style: none; }
+        .footer-section li { margin-bottom: 10px; }
+        .footer-section a { color: var(--gray-100); text-decoration: none; font-size: 14px; transition: color 0.2s; }
+        .footer-section a:hover { color: var(--gold); }
+        .footer-bottom { padding-top: 30px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; font-size: 12px; color: var(--gray-200); letter-spacing: 0.05em; position: relative; z-index: 2; }
+        .social-links { display: flex; gap: 12px; }
+        .social-link { width: 38px; height: 38px; background: var(--gold-glow); border: 1px solid var(--line); border-radius: 8px; display: flex; align-items: center; justify-content: center; color: var(--gold); text-decoration: none; font-weight: 600; font-size: 13px; transition: all 0.2s; }
+        .social-link:hover { background: var(--gold); color: var(--night); border-color: var(--gold); }
+
+        .float-cta { position: fixed; bottom: 28px; right: 28px; z-index: 999; display: flex; flex-direction: column; gap: 10px; }
+        .float-btn { width: 56px; height: 56px; border-radius: 50%; display: flex; align-items: center; justify-content: center; text-decoration: none; font-size: 22px; transition: all 0.25s; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4); }
+        .float-btn.wa { background: #25d366; color: white; }
+        .float-btn.wa:hover { transform: translateY(-3px) scale(1.05); box-shadow: 0 12px 32px rgba(37, 211, 102, 0.5); }
+        .float-btn.phone { background: var(--gold); color: var(--night); }
+        .float-btn.phone:hover { transform: translateY(-3px) scale(1.05); box-shadow: 0 12px 32px rgba(212, 175, 55, 0.5); }
+
+        .reveal { opacity: 0; transform: translateY(24px); transition: opacity 1s cubic-bezier(0.16, 1, 0.3, 1), transform 1s cubic-bezier(0.16, 1, 0.3, 1); }
+        .reveal.visible { opacity: 1; transform: translateY(0); }
+
+        @media (max-width: 1024px) {
+            .container { padding: 0 24px; }
+            nav ul { display: none; }
+            .hero-grid, .about-grid, .calculator-grid, .contact-grid { grid-template-columns: 1fr; gap: 48px; }
+            .services-grid, .testimonials-grid, .certifications-grid, .languages-grid { grid-template-columns: 1fr; }
+            .service-card.featured, .testimonial-card.featured { grid-column: auto; grid-row: auto; }
+            .about-sticky { position: static; }
+            .footer-grid { grid-template-columns: 1fr 1fr; gap: 40px; }
+            .contact-wrap { padding: 48px 32px; }
+            .languages-wrap { padding: 48px 28px; }
+        }
+        @media (max-width: 640px) {
+            section { padding: 80px 0; }
+            .hero { padding: 120px 0 60px; }
+            .hero-cta, .contact-cta-main { flex-direction: column; width: 100%; }
+            .btn { width: 100%; justify-content: center; }
+            .hero-stats { grid-template-columns: 1fr; gap: 20px; }
+            .stat { border-right: none; border-bottom: 1px solid var(--line); padding: 16px 0; }
+            .stat:last-child { border-bottom: none; }
+            .footer-grid { grid-template-columns: 1fr; }
+            .form-row { grid-template-columns: 1fr; }
+            .lang-switcher { display: none; }
+            .nav-right .btn-outline { display: none; }
+            .logo-text strong { font-size: 16px; }
+            .logo-text small { font-size: 9px; }
+            .portrait-card { padding: 28px; }
+            .portrait-avatar::before { font-size: 100px; }
+            .about-values { grid-template-columns: 1fr; }
+            .timeline-wrap { padding-left: 40px; }
+            .timeline-dot { left: -32px; }
+            .timeline-wrap::before { left: 10px; }
+            .result-value { font-size: 48px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="bg-ambient"></div>
+
+    <header id="header">
+        <div class="container">
+            <div class="nav-wrapper">
+                <a href="#" class="logo">
+                    <div class="logo-mark">AK</div>
+                    <div class="logo-text">
+                        <strong>Anastasia Kalentiev</strong>
+                        <small data-i18n="logo.subtitle">Spain Expert · Málaga</small>
+                    </div>
+                </a>
+
+                <nav>
+                    <ul>
+                        <li><a href="#about" data-i18n="nav.about">About</a></li>
+                        <li><a href="#services" data-i18n="nav.services">Services</a></li>
+                        <li><a href="#journey" data-i18n="nav.journey">Journey</a></li>
+                        <li><a href="#pricing" data-i18n="nav.pricing">Pricing</a></li>
+                        <li><a href="#faq" data-i18n="nav.faq">FAQ</a></li>
+                        <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+                    </ul>
+                </nav>
+
+                <div class="nav-right">
+                    <div class="lang-switcher">
+                        <button class="lang-btn" data-lang="en">EN</button>
+                        <button class="lang-btn" data-lang="ru">RU</button>
+                        <button class="lang-btn" data-lang="es">ES</button>
+                    </div>
+                    <a href="#contact" class="btn btn-outline" data-i18n="nav.bookCall">Book Call</a>
+                    <a href="https://wa.me/34622267919" class="btn btn-primary" data-i18n="nav.whatsapp">WhatsApp →</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content">
+                    <div class="hero-eyebrow" data-i18n="hero.eyebrow">Licensed Administrative Manager · 20 Years</div>
+                    <h1 class="hero-name">
+                        <span class="gold">Anastasia</span><br>
+                        <span class="stroke">Kalentiev</span>
+                    </h1>
+                    <p class="hero-title" data-i18n-html="hero.title">Your trusted <span class="gold">immigration & expat</span> partner in Spain — no call centers, no templates, just real expertise.</p>
+                    <p class="hero-description" data-i18n-html="hero.description">I help expats, freelancers, families and investors navigate Spanish bureaucracy with <strong>personalized, multilingual guidance</strong>. From visas and residence permits to tax filings and international successions.</p>
+                    <div class="hero-cta">
+                        <a href="#contact" class="btn btn-primary" data-i18n="hero.cta1">Schedule Free Consultation →</a>
+                        <a href="#services" class="btn btn-ghost" data-i18n="hero.cta2">Explore Services</a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <div class="stat-number">20+</div>
+                            <div class="stat-label" data-i18n="hero.stat1">Years experience</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">3</div>
+                            <div class="stat-label" data-i18n="hero.stat2">Languages spoken</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">500+</div>
+                            <div class="stat-label" data-i18n="hero.stat3">Cases resolved</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="portrait-card">
+                        <div class="portrait-avatar"></div>
+                        <div class="portrait-info">
+                            <div class="portrait-role" data-i18n-html="hero.role">Immigration <em>&</em> Administrative Manager</div>
+                            <div class="portrait-subtitle" data-i18n="hero.subtitle">Gestora Administrativa Colegiada</div>
+                            <div class="portrait-badges">
+                                <span class="badge" data-i18n="hero.badge1">🇪🇸 Spanish Law</span>
+                                <span class="badge" data-i18n="hero.badge2">🇷🇺 RU / EN / ES</span>
+                                <span class="badge" data-i18n="hero.badge3">✓ Licensed</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="marquee">
+        <div class="marquee-track">
+            <span class="marquee-item" data-i18n-html="marquee.1">Residence <em>permits</em></span>
+            <span class="marquee-item" data-i18n-html="marquee.2">Golden <em>visa</em></span>
+            <span class="marquee-item" data-i18n-html="marquee.3">Non-lucrative <em>visa</em></span>
+            <span class="marquee-item" data-i18n-html="marquee.4">Digital <em>nomad</em></span>
+            <span class="marquee-item" data-i18n-html="marquee.5">Freelance <em>tax</em></span>
+            <span class="marquee-item" data-i18n-html="marquee.6">International <em>succession</em></span>
+            <span class="marquee-item" data-i18n-html="marquee.7">Family <em>reunification</em></span>
+            <span class="marquee-item" data-i18n-html="marquee.8">Spanish <em>nationality</em></span>
+            <span class="marquee-item" data-i18n-html="marquee.1">Residence <em>permits</em></span>
+            <span class="marquee-item" data-i18n-html="marquee.2">Golden <em>visa</em></span>
+            <span class="marquee-item" data-i18n-html="marquee.3">Non-lucrative <em>visa</em></span>
+            <span class="marquee-item" data-i18n-html="marquee.4">Digital <em>nomad</em></span>
+            <span class="marquee-item" data-i18n-html="marquee.5">Freelance <em>tax</em></span>
+            <span class="marquee-item" data-i18n-html="marquee.6">International <em>succession</em></span>
+            <span class="marquee-item" data-i18n-html="marquee.7">Family <em>reunification</em></span>
+            <span class="marquee-item" data-i18n-html="marquee.8">Spanish <em>nationality</em></span>
+        </div>
+    </div>
+
+    <section class="section" id="about">
+        <div class="container">
+            <div class="section-head reveal">
+                <div class="section-num" data-i18n="about.num">◆ 01 · About Anastasia</div>
+                <h2 class="section-title" data-i18n-html="about.title">A <em>real person</em>, not a call center.</h2>
+                <p class="section-sub" data-i18n="about.sub">For over two decades, I've helped expats from Russia, Europe, the Americas and beyond build their life in Spain.</p>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-sticky reveal">
+                    <div class="about-portrait">
+                        <div class="about-portrait-glow"></div>
+                    </div>
+                    <div class="about-meta">
+                        <div class="about-meta-item">
+                            <div class="about-meta-label" data-i18n="about.meta.location.label">◆ Location</div>
+                            <div class="about-meta-value" data-i18n-html="about.meta.location.value">Málaga, <span class="gold">Spain</span></div>
+                        </div>
+                        <div class="about-meta-item">
+                            <div class="about-meta-label" data-i18n="about.meta.languages.label">◆ Languages</div>
+                            <div class="about-meta-value" data-i18n-html="about.meta.languages.value"><span class="gold">EN · RU · ES</span></div>
+                        </div>
+                        <div class="about-meta-item">
+                            <div class="about-meta-label" data-i18n="about.meta.experience.label">◆ Experience</div>
+                            <div class="about-meta-value" data-i18n-html="about.meta.experience.value"><span class="gold">20+</span> years</div>
+                        </div>
+                        <div class="about-meta-item">
+                            <div class="about-meta-label" data-i18n="about.meta.status.label">◆ Status</div>
+                            <div class="about-meta-value" data-i18n-html="about.meta.status.value">Colegiada <span class="gold">✓</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-content reveal">
+                    <h3 data-i18n-html="about.heading">Expert guidance, <em>one-to-one</em>, adapted to your goals.</h3>
+                    <p data-i18n="about.text">With top-tier training in Spanish immigration and administrative law, I combine legal expertise with genuine local knowledge. Every case is handled personally — no delegating to juniors, no automated replies.</p>
+                    
+                    <div class="about-quote">
+                        <p data-i18n="about.quote">"Legal. Professional. Without unnecessary bureaucracy."</p>
+                        <cite data-i18n="about.quoteAuthor">— My working philosophy</cite>
+                    </div>
+
+                    <div class="about-values">
+                        <div class="about-value">
+                            <div class="about-value-num">i.</div>
+                            <h4 data-i18n="about.value1.title">Direct contact</h4>
+                            <p data-i18n="about.value1.text">You talk to me directly. Not a sales team. Not a chatbot.</p>
+                        </div>
+                        <div class="about-value">
+                            <div class="about-value-num">ii.</div>
+                            <h4 data-i18n="about.value2.title">Proactive</h4>
+                            <p data-i18n="about.value2.text">I anticipate problems before they become emergencies.</p>
+                        </div>
+                        <div class="about-value">
+                            <div class="about-value-num">iii.</div>
+                            <h4 data-i18n="about.value3.title">Transparent</h4>
+                            <p data-i18n="about.value3.text">Clear fees. No hidden costs. Written proposals always.</p>
+                        </div>
+                        <div class="about-value">
+                            <div class="about-value-num">iv.</div>
+                            <h4 data-i18n="about.value4.title">Specialized</h4>
+                            <p data-i18n="about.value4.text">Deep knowledge of expat and Russian-speaking community needs.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section alt" id="services">
+        <div class="container">
+            <div class="section-head reveal">
+                <div class="section-num" data-i18n="services.num">◆ 02 · Services</div>
+                <h2 class="section-title" data-i18n-html="services.title">End-to-end <em>expat services.</em></h2>
+                <p class="section-sub" data-i18n="services.sub">From your first visa to your Spanish nationality — I handle every administrative detail of your life in Spain.</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card featured reveal">
+                    <div class="service-icon">🛂</div>
+                    <div class="service-num" data-i18n="services.1.num">◆ 01 · Core service</div>
+                    <h3 data-i18n="services.1.title">Immigration & Residence</h3>
+                    <p data-i18n="services.1.desc">Complete visa and residence permit services for all categories — work, investment, digital nomad, family reunification, non-lucrative, and Spanish nationality applications.</p>
+                    <ul class="service-features">
+                        <li data-i18n="services.1.f1">Visa applications</li>
+                        <li data-i18n="services.1.f2">TIE renewals</li>
+                        <li data-i18n="services.1.f3">Golden visa</li>
+                        <li data-i18n="services.1.f4">Digital nomad</li>
+                        <li data-i18n="services.1.f5">Nationality</li>
+                        <li data-i18n="services.1.f6">Extraordinary regularization</li>
+                    </ul>
+                </div>
+
+                <div class="service-card reveal">
+                    <div class="service-icon">💼</div>
+                    <div class="service-num" data-i18n="services.2.num">◆ 02</div>
+                    <h3 data-i18n="services.2.title">Freelance & Tax</h3>
+                    <p data-i18n="services.2.desc">Full autónomo registration and ongoing tax compliance for expat professionals.</p>
+                    <ul class="service-features">
+                        <li data-i18n="services.2.f1">Autónomo setup</li>
+                        <li data-i18n="services.2.f2">IRPF returns</li>
+                        <li data-i18n="services.2.f3">Non-resident tax</li>
+                    </ul>
+                </div>
+
+                <div class="service-card reveal">
+                    <div class="service-icon">🏠</div>
+                    <div class="service-num" data-i18n="services.3.num">◆ 03</div>
+                    <h3 data-i18n="services.3.title">Property & Succession</h3>
+                    <p data-i18n="services.3.desc">Legal support for property purchases, rentals and international inheritance cases.</p>
+                    <ul class="service-features">
+                        <li data-i18n="services.3.f1">Purchase support</li>
+                        <li data-i18n="services.3.f2">International wills</li>
+                        <li data-i18n="services.3.f3">European succession</li>
+                    </ul>
+                </div>
+
+                <div class="service-card reveal">
+                    <div class="service-icon">🚗</div>
+                    <div class="service-num" data-i18n="services.4.num">◆ 04</div>
+                    <h3 data-i18n="services.4.title">Vehicles & Driving</h3>
+                    <p data-i18n="services.4.desc">Vehicle imports, ownership transfers and foreign license exchanges.</p>
+                    <ul class="service-features">
+                        <li data-i18n="services.4.f1">Import registration</li>
+                        <li data-i18n="services.4.f2">License exchange</li>
+                        <li data-i18n="services.4.f3">ITV assistance</li>
+                    </ul>
+                </div>
+
+                <div class="service-card reveal">
+                    <div class="service-icon">🏢</div>
+                    <div class="service-num" data-i18n="services.5.num">◆ 05</div>
+                    <h3 data-i18n="services.5.title">Business & Corporate</h3>
+                    <p data-i18n="services.5.desc">Company formation, licenses and ongoing administrative support for entrepreneurs.</p>
+                    <ul class="service-features">
+                        <li data-i18n="services.5.f1">SL incorporation</li>
+                        <li data-i18n="services.5.f2">Business licenses</li>
+                        <li data-i18n="services.5.f3">Corporate tax</li>
+                    </ul>
+                </div>
+
+                <div class="service-card reveal">
+                    <div class="service-icon">👨‍👩‍👧</div>
+                    <div class="service-num" data-i18n="services.6.num">◆ 06</div>
+                    <h3 data-i18n="services.6.title">Family & Daily Life</h3>
+                    <p data-i18n="services.6.desc">Support for marriage, birth certificates, healthcare, and settling your family.</p>
+                    <ul class="service-features">
+                        <li data-i18n="services.6.f1">Family reunification</li>
+                        <li data-i18n="services.6.f2">Healthcare setup</li>
+                        <li data-i18n="services.6.f3">Empadronamiento</li>
+                    </ul>
+                </div>
+
+                <div class="service-card reveal">
+                    <div class="service-icon">📋</div>
+                    <div class="service-num" data-i18n="services.7.num">◆ 07</div>
+                    <h3 data-i18n="services.7.title">Administrative General</h3>
+                    <p data-i18n="services.7.desc">Notarial coordination, digital certificates, and response to official notifications.</p>
+                    <ul class="service-features">
+                        <li data-i18n="services.7.f1">Digital certificates</li>
+                        <li data-i18n="services.7.f2">Notary coordination</li>
+                        <li data-i18n="services.7.f3">Appeals & fines</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="journey">
+        <div class="container">
+            <div class="section-head center reveal">
+                <div class="section-num" data-i18n="journey.num">◆ 03 · Your Journey</div>
+                <h2 class="section-title" data-i18n-html="journey.title">From first call to <em>full settlement.</em></h2>
+                <p class="section-sub" data-i18n="journey.sub">A clear, proven process I've refined over 20 years helping expats relocate to Spain.</p>
+            </div>
+
+            <div class="timeline-wrap">
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-step" data-i18n="journey.step1.tag">Step 01</div>
+                    <h3 data-i18n="journey.step1.title">Free Initial Consultation</h3>
+                    <p data-i18n="journey.step1.text">We discuss your situation, goals and timeline. I assess eligibility and outline the best pathway — with no obligation and no sales pressure.</p>
+                    <div class="timeline-duration" data-i18n="journey.step1.duration">⏱ 30-45 minutes</div>
+                </div>
+
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-step" data-i18n="journey.step2.tag">Step 02</div>
+                    <h3 data-i18n="journey.step2.title">Written Proposal & Strategy</h3>
+                    <p data-i18n="journey.step2.text">You receive a detailed written proposal with the legal strategy, required documents, timeline and transparent fees. You decide before we proceed.</p>
+                    <div class="timeline-duration" data-i18n="journey.step2.duration">⏱ 2-5 days</div>
+                </div>
+
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-step" data-i18n="journey.step3.tag">Step 03</div>
+                    <h3 data-i18n="journey.step3.title">Document Preparation</h3>
+                    <p data-i18n="journey.step3.text">I compile, review and prepare all required documentation, including translations, apostilles and legalization where needed.</p>
+                    <div class="timeline-duration" data-i18n="journey.step3.duration">⏱ 1-3 weeks</div>
+                </div>
+
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-step" data-i18n="journey.step4.tag">Step 04</div>
+                    <h3 data-i18n="journey.step4.title">Submission & Tracking</h3>
+                    <p data-i18n="journey.step4.text">I submit your application electronically, track its progress, and handle any official requests for additional information.</p>
+                    <div class="timeline-duration" data-i18n="journey.step4.duration">⏱ 1-6 months</div>
+                </div>
+
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-step" data-i18n="journey.step5.tag">Step 05</div>
+                    <h3 data-i18n="journey.step5.title">Approval & Full Integration</h3>
+                    <p data-i18n="journey.step5.text">Once approved, I assist with your arrival, NIE/TIE, bank account, empadronamiento and any other settlement tasks — then remain available for renewals, taxes and life in Spain.</p>
+                    <div class="timeline-duration" data-i18n="journey.step5.duration">⏱ Ongoing relationship</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section alt">
+        <div class="container">
+            <div class="section-head reveal">
+                <div class="section-num" data-i18n="testimonials.num">◆ 04 · Client Stories</div>
+                <h2 class="section-title" data-i18n-html="testimonials.title">Trusted by <em>expats worldwide.</em></h2>
+                <p class="section-sub" data-i18n="testimonials.sub">Real stories from clients across Russia, Europe, the Americas and beyond who made Spain their home with my help.</p>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card featured reveal">
+                    <div class="testimonial-flag">🇷🇺</div>
+                    <p class="testimonial-text" data-i18n="testimonials.1.text">"Anastasia made our relocation from Moscow completely smooth. Her knowledge of both Russian and Spanish systems, combined with her personal approach, saved us months of confusion. Our residence permits were approved in record time. She didn't just handle paperwork — she became our trusted advisor in Spain."</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">AK</div>
+                        <div>
+                            <div class="testimonial-name" data-i18n="testimonials.1.name">Alexei & Katya</div>
+                            <div class="testimonial-role" data-i18n="testimonials.1.role">Family relocation · Moscow → Marbella</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card reveal">
+                    <div class="testimonial-flag">🇬🇧</div>
+                    <p class="testimonial-text" data-i18n="testimonials.2.text">"As a freelancer from London, Spanish tax requirements felt impossible. Anastasia handled my autónomo registration and every quarterly filing perfectly. Professional, responsive, and clear in English."</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">JW</div>
+                        <div>
+                            <div class="testimonial-name" data-i18n="testimonials.2.name">James Wilson</div>
+                            <div class="testimonial-role" data-i18n="testimonials.2.role">Freelance consultant · UK</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card reveal">
+                    <div class="testimonial-flag">🇺🇸</div>
+                    <p class="testimonial-text" data-i18n="testimonials.3.text">"We bought property in Marbella as investment but knew nothing about Spanish inheritance law. Anastasia explained everything clearly and set up the right structures to protect our family."</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">MR</div>
+                        <div>
+                            <div class="testimonial-name" data-i18n="testimonials.3.name">Michael & Rachel</div>
+                            <div class="testimonial-role" data-i18n="testimonials.3.role">Property investors · USA</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card reveal">
+                    <div class="testimonial-flag">🇩🇪</div>
+                    <p class="testimonial-text" data-i18n="testimonials.4.text">"The digital nomad visa seemed impossible until I found Anastasia. She guided me through every document and even helped with empadronamiento. Now living my dream in Málaga!"</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">SB</div>
+                        <div>
+                            <div class="testimonial-name" data-i18n="testimonials.4.name">Sophie Bauer</div>
+                            <div class="testimonial-role" data-i18n="testimonials.4.role">Digital nomad · Germany</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card reveal">
+                    <div class="testimonial-flag">🇦🇷</div>
+                    <p class="testimonial-text" data-i18n="testimonials.5.text">"Después de años navegando sola la burocracia española, encontré a Anastasia. Su conocimiento del sistema y trato personalizado hicieron toda la diferencia. ¡Totalmente recomendada!"</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">LM</div>
+                        <div>
+                            <div class="testimonial-name" data-i18n="testimonials.5.name">Laura Martínez</div>
+                            <div class="testimonial-role" data-i18n="testimonials.5.role">Residence renewal · Argentina</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card reveal">
+                    <div class="testimonial-flag">🇳🇱</div>
+                    <p class="testimonial-text" data-i18n="testimonials.6.text">"Setting up my business in Spain was daunting, but Anastasia handled everything — company formation, licensing, taxes. Her ongoing support is invaluable as I grow."</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">PV</div>
+                        <div>
+                            <div class="testimonial-name" data-i18n="testimonials.6.name">Peter van der Berg</div>
+                            <div class="testimonial-role" data-i18n="testimonials.6.role">Entrepreneur · Netherlands</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="languages-wrap reveal">
+                <div class="section-num" style="justify-content: center;" data-i18n="languages.num">◆ Multilingual Service</div>
+                <h2 class="languages-title" data-i18n-html="languages.title">We speak <em>your language.</em></h2>
+                <p class="languages-sub" data-i18n="languages.sub">Real expertise in three languages — no Google Translate, no misunderstandings on legal matters.</p>
+
+                <div class="languages-grid">
+                    <div class="language-card">
+                        <div class="language-flag">🇬🇧</div>
+                        <div class="language-name"><em>English</em></div>
+                        <div class="language-native" data-i18n="languages.en">Full professional proficiency</div>
+                    </div>
+                    <div class="language-card">
+                        <div class="language-flag">🇷🇺</div>
+                        <div class="language-name"><em>Русский</em></div>
+                        <div class="language-native" data-i18n="languages.ru">Native · Specialized in RU expats</div>
+                    </div>
+                    <div class="language-card">
+                        <div class="language-flag">🇪🇸</div>
+                        <div class="language-name"><em>Español</em></div>
+                        <div class="language-native" data-i18n="languages.es">Professional · Legal & admin</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section alt" id="pricing">
+        <div class="container">
+            <div class="section-head reveal">
+                <div class="section-num" data-i18n="pricing.num">◆ 05 · Transparent Pricing</div>
+                <h2 class="section-title" data-i18n-html="pricing.title">Estimate your <em>service cost.</em></h2>
+                <p class="section-sub" data-i18n="pricing.sub">Use my calculator for a preliminary estimate. Final pricing is always confirmed in writing before any work begins.</p>
+            </div>
+
+            <div class="calculator-grid">
+                <div class="calculator-form reveal">
+                    <div class="form-head">
+                        <h3 data-i18n="pricing.formTitle">Tell me about your case</h3>
+                        <p data-i18n="pricing.formSub">Get an instant estimate based on your needs.</p>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label" data-i18n="pricing.serviceLabel">Service type</label>
+                        <select class="form-select" id="serviceType">
+                            <option value="" data-i18n="pricing.selectService">Select a service...</option>
+                            <option value="residence" data-i18n="pricing.opt.residence">Residence Permit (TIE)</option>
+                            <option value="golden" data-i18n="pricing.opt.golden">Golden Visa</option>
+                            <option value="nomad" data-i18n="pricing.opt.nomad">Digital Nomad Visa</option>
+                            <option value="nonlucrative" data-i18n="pricing.opt.nonlucrative">Non-Lucrative Visa</option>
+                            <option value="freelance" data-i18n="pricing.opt.freelance">Freelance (Autónomo) Setup</option>
+                            <option value="property" data-i18n="pricing.opt.property">Property Purchase Support</option>
+                            <option value="company" data-i18n="pricing.opt.company">Company Formation (SL)</option>
+                            <option value="nationality" data-i18n="pricing.opt.nationality">Spanish Nationality</option>
+                            <option value="succession" data-i18n="pricing.opt.succession">International Succession</option>
+                            <option value="family" data-i18n="pricing.opt.family">Family Reunification</option>
+                        </select>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label class="form-label" data-i18n="pricing.complexityLabel">Complexity</label>
+                            <select class="form-select" id="complexity">
+                                <option value="standard" data-i18n="pricing.complexity.standard">Standard</option>
+                                <option value="complex" data-i18n="pricing.complexity.complex">Complex case</option>
+                                <option value="urgent" data-i18n="pricing.complexity.urgent">Urgent processing</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" data-i18n="pricing.applicantsLabel">Applicants</label>
+                            <input type="number" class="form-input" id="applicants" value="1" min="1" max="10">
+                        </div>
+                    </div>
+
+                    <button class="btn btn-primary" onclick="calculatePrice()" style="width: 100%; justify-content: center; margin-top: 12px;" data-i18n="pricing.calculate">Calculate Estimate →</button>
+                </div>
+
+                <div class="reveal">
+                    <div class="result-card" id="resultCard" style="display: none;">
+                        <div class="result-label" data-i18n="pricing.resultLabel">◆ Estimated fee</div>
+                        <div class="result-value" id="resultPrice">€0</div>
+                        <div class="result-note" id="resultNote" data-i18n="pricing.defaultNote">Professional service fee only. Government taxes and fees billed separately.</div>
+                    </div>
+
+                    <ul class="result-features" id="resultFeatures">
+                        <li data-i18n="pricing.default.1">Select a service above to see pricing estimate</li>
+                        <li data-i18n="pricing.default.2">All prices include document preparation</li>
+                        <li data-i18n="pricing.default.3">Government fees billed separately</li>
+                        <li data-i18n="pricing.default.4">Free initial consultation included</li>
+                        <li data-i18n="pricing.default.5">Written proposal before any commitment</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="section-head center reveal">
+                <div class="section-num" data-i18n="certs.num">◆ 06 · Credentials</div>
+                <h2 class="section-title" data-i18n-html="certs.title">Licensed, <em>insured</em>, trusted.</h2>
+            </div>
+
+            <div class="certifications-grid">
+                <div class="certification-item reveal">
+                    <div class="certification-icon">🎓</div>
+                    <div class="certification-title" data-i18n="certs.1.title">Licensed Professional</div>
+                    <div class="certification-text" data-i18n="certs.1.text">Registered Administrative Manager with official colegiación</div>
+                </div>
+
+                <div class="certification-item reveal">
+                    <div class="certification-icon">⚖️</div>
+                    <div class="certification-title" data-i18n="certs.2.title">Legal Compliance</div>
+                    <div class="certification-text" data-i18n="certs.2.text">Full compliance with Spanish administrative and immigration law</div>
+                </div>
+
+                <div class="certification-item reveal">
+                    <div class="certification-icon">🛡️</div>
+                    <div class="certification-title" data-i18n="certs.3.title">Professional Insurance</div>
+                    <div class="certification-text" data-i18n="certs.3.text">Liability insurance covering all administrative services</div>
+                </div>
+
+                <div class="certification-item reveal">
+                    <div class="certification-icon">🤝</div>
+                    <div class="certification-title" data-i18n="certs.4.title">Professional Network</div>
+                    <div class="certification-text" data-i18n="certs.4.text">Connected with notaries, lawyers and government offices</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section alt" id="faq">
+        <div class="container">
+            <div class="section-head center reveal">
+                <div class="section-num" data-i18n="faq.num">◆ 07 · Frequently Asked</div>
+                <h2 class="section-title" data-i18n-html="faq.title">Common <em>questions,</em> clear answers.</h2>
+            </div>
+
+            <div class="faq-list">
+                <div class="faq-item">
+                    <div class="faq-q" onclick="toggleFaq(this)">
+                        <span class="faq-num">01</span>
+                        <span class="faq-q-text" data-i18n="faq.1.q">Is the initial consultation really free?</span>
+                        <div class="faq-toggle">+</div>
+                    </div>
+                    <div class="faq-a"><p data-i18n="faq.1.a">Yes, completely free and without obligation. It lasts 30-45 minutes and can be done by phone, WhatsApp video call, or in person at my Málaga office. The goal is to understand your situation, assess eligibility, and outline the best legal pathway — so you can decide with full information.</p></div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-q" onclick="toggleFaq(this)">
+                        <span class="faq-num">02</span>
+                        <span class="faq-q-text" data-i18n="faq.2.q">Do you work with clients outside Málaga?</span>
+                        <div class="faq-toggle">+</div>
+                    </div>
+                    <div class="faq-a"><p data-i18n="faq.2.a">Yes. Most Spanish immigration and administrative procedures can be handled entirely online via the official electronic registry. I work with clients across all of Spain and with international clients who haven't even arrived yet. Physical presence is only required for specific procedures like TIE fingerprinting.</p></div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-q" onclick="toggleFaq(this)">
+                        <span class="faq-num">03</span>
+                        <span class="faq-q-text" data-i18n="faq.3.q">How do your fees compare to big law firms?</span>
+                        <div class="faq-toggle">+</div>
+                    </div>
+                    <div class="faq-a"><p data-i18n="faq.3.a">Typically 30-50% lower than large firms because my model is lean — you work directly with me, the licensed professional handling your case, not with a junior lawyer or paralegal. You get senior-level expertise without paying for office overhead or partner profits.</p></div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-q" onclick="toggleFaq(this)">
+                        <span class="faq-num">04</span>
+                        <span class="faq-q-text" data-i18n="faq.4.q">What's the difference between a gestor and a lawyer?</span>
+                        <div class="faq-toggle">+</div>
+                    </div>
+                    <div class="faq-a"><p data-i18n="faq.4.a">A "gestor administrativo colegiado" is a licensed administrative professional with specific state-recognized credentials to represent clients before Spanish public administrations. For most immigration, tax, vehicle, and corporate filings, a gestor is the right professional — and typically faster and more affordable than a lawyer. For litigation or court procedures, you would need an abogado.</p></div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-q" onclick="toggleFaq(this)">
+                        <span class="faq-num">05</span>
+                        <span class="faq-q-text" data-i18n="faq.5.q">Can you help with the extraordinary regularization process?</span>
+                        <div class="faq-toggle">+</div>
+                    </div>
+                    <div class="faq-a"><p data-i18n="faq.5.a">Yes. The extraordinary regularization is a time-limited opportunity for migrants already living in Spain to regularize their status. I'm actively assisting clients through this process — it requires specific documentation and timing, so I recommend acting quickly. Contact me for a consultation about your specific situation.</p></div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-q" onclick="toggleFaq(this)">
+                        <span class="faq-num">06</span>
+                        <span class="faq-q-text" data-i18n="faq.6.q">Do you handle international inheritances?</span>
+                        <div class="faq-toggle">+</div>
+                    </div>
+                    <div class="faq-a"><p data-i18n="faq.6.a">Yes, this is one of my specialties. International succession involves complex interactions between Spanish inheritance law, EU succession regulations, and the laws of the deceased's country of origin. I coordinate with professionals in other jurisdictions when needed and handle Spanish property, tax filings, and succession procedures end-to-end.</p></div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-q" onclick="toggleFaq(this)">
+                        <span class="faq-num">07</span>
+                        <span class="faq-q-text" data-i18n="faq.7.q">How quickly can you respond to my questions?</span>
+                        <div class="faq-toggle">+</div>
+                    </div>
+                    <div class="faq-a"><p data-i18n="faq.7.a">Clients with an active case receive responses within 24 hours on business days, often much faster. For urgent matters, WhatsApp is the best channel. New inquiries receive a response within 48 hours. I don't use automated chatbots — every reply comes directly from me.</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="contact">
+        <div class="container">
+            <div class="section-head center reveal">
+                <div class="section-num" data-i18n="contact.num">◆ 08 · Get in Touch</div>
+                <h2 class="section-title" data-i18n-html="contact.title">Ready to <em>start?</em></h2>
+                <p class="section-sub" data-i18n="contact.sub">Book your free consultation today. I respond personally to every inquiry.</p>
+            </div>
+
+            <div class="contact-wrap reveal">
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <h2 data-i18n-html="contact.heading">Let's talk about your <em>case.</em></h2>
+                        <p data-i18n="contact.text">Whether you're planning a move, facing a deadline, or just have questions — I'm here to help. The first consultation is always free and confidential.</p>
+
+                        <div class="contact-methods">
+                            <a href="https://wa.me/34622267919" class="contact-method">
+                                <div class="contact-method-icon">💬</div>
+                                <div class="contact-method-text">
+                                    <h4 data-i18n="contact.wa.title">WhatsApp · Direct</h4>
+                                    <p>+34 622 26 79 19</p>
+                                    <small data-i18n="contact.wa.sub">Fastest response · EN / RU / ES</small>
+                                </div>
+                            </a>
+
+                            <a href="tel:+34622267919" class="contact-method">
+                                <div class="contact-method-icon">📞</div>
+                                <div class="contact-method-text">
+                                    <h4 data-i18n="contact.phone.title">Phone</h4>
+                                    <p>+34 622 26 79 19</p>
+                                    <small data-i18n="contact.phone.sub">Mon-Fri · 9:00-18:00 CET</small>
+                                </div>
+                            </a>
+
+                            <a href="mailto:info@spainexpert.es" class="contact-method">
+                                <div class="contact-method-icon">✉️</div>
+                                <div class="contact-method-text">
+                                    <h4 data-i18n="contact.email.title">Email</h4>
+                                    <p>info@spainexpert.es</p>
+                                    <small data-i18n="contact.email.sub">Response within 48h</small>
+                                </div>
+                            </a>
+                        </div>
+
+                        <div class="contact-cta-main">
+                            <a href="https://wa.me/34622267919" class="btn-whatsapp" data-i18n="contact.waBtn">💬 WhatsApp Anastasia</a>
+                            <a href="https://www.instagram.com/spainexpert.es/" target="_blank" class="btn btn-outline">Instagram</a>
+                        </div>
+                    </div>
+
+                    <form class="contact-form" onsubmit="event.preventDefault(); alert(document.documentElement.lang === 'ru' ? 'Спасибо! Отвечу в течение 48 часов.' : document.documentElement.lang === 'es' ? '¡Gracias! Responderé en 48 horas.' : 'Thank you! I will reply within 48 hours.');">
+                        <h3 data-i18n="contact.formTitle">Request a consultation</h3>
+                        <p class="form-sub" data-i18n="contact.formSub">I'll get back to you within 48 hours with a personalized response.</p>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label class="form-label" data-i18n="contact.form.name">Full name</label>
+                                <input type="text" class="form-input" data-i18n-placeholder="contact.form.namePh" placeholder="Your name" required>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" data-i18n="contact.form.nationality">Nationality</label>
+                                <input type="text" class="form-input" data-i18n-placeholder="contact.form.nationalityPh" placeholder="Country" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label" data-i18n="contact.form.email">Email</label>
+                            <input type="email" class="form-input" placeholder="your@email.com" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label" data-i18n="contact.form.lang">Preferred language</label>
+                            <select class="form-select">
+                                <option data-i18n="contact.form.langOpt1">English</option>
+                                <option data-i18n="contact.form.langOpt2">Русский</option>
+                                <option data-i18n="contact.form.langOpt3">Español</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label" data-i18n="contact.form.service">Service needed</label>
+                            <select class="form-select">
+                                <option data-i18n="contact.form.serviceOpt1">Immigration / Residence</option>
+                                <option data-i18n="contact.form.serviceOpt2">Freelance / Tax</option>
+                                <option data-i18n="contact.form.serviceOpt3">Property / Succession</option>
+                                <option data-i18n="contact.form.serviceOpt4">Business / Corporate</option>
+                                <option data-i18n="contact.form.serviceOpt5">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label" data-i18n="contact.form.case">Tell me about your case</label>
+                            <textarea class="form-input" rows="4" data-i18n-placeholder="contact.form.casePh" placeholder="Brief description..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;" data-i18n="contact.form.submit">Send Request →</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="brand-name">Anastasia <em>Kalentiev</em></div>
+                    <p data-i18n="footer.brand">Licensed Administrative Manager with 20+ years of experience. Immigration, tax and administrative services for expats in Spain. Bilingual EN / RU / ES.</p>
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/anastasia-kalentiev-0825a3" class="social-link" target="_blank">in</a>
+                        <a href="https://www.instagram.com/spainexpert.es/" class="social-link" target="_blank">ig</a>
+                        <a href="https://wa.me/34622267919" class="social-link">wa</a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h5 data-i18n="footer.services.title">◆ Services</h5>
+                    <ul>
+                        <li><a href="#services" data-i18n="footer.services.1">Immigration</a></li>
+                        <li><a href="#services" data-i18n="footer.services.2">Freelance & Tax</a></li>
+                        <li><a href="#services" data-i18n="footer.services.3">Property</a></li>
+                        <li><a href="#services" data-i18n="footer.services.4">Business</a></li>
+                        <li><a href="#services" data-i18n="footer.services.5">Succession</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h5 data-i18n="footer.navigate.title">◆ Navigate</h5>
+                    <ul>
+                        <li><a href="#about" data-i18n="footer.navigate.1">About</a></li>
+                        <li><a href="#journey" data-i18n="footer.navigate.2">Journey</a></li>
+                        <li><a href="#pricing" data-i18n="footer.navigate.3">Pricing</a></li>
+                        <li><a href="#faq" data-i18n="footer.navigate.4">FAQ</a></li>
+                        <li><a href="#contact" data-i18n="footer.navigate.5">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h5 data-i18n="footer.contact.title">◆ Contact</h5>
+                    <ul>
+                        <li><a href="tel:+34622267919">+34 622 26 79 19</a></li>
+                        <li><a href="mailto:info@spainexpert.es">info@spainexpert.es</a></li>
+                        <li><a href="https://wa.me/34622267919">WhatsApp</a></li>
+                        <li data-i18n="footer.contact.location">Málaga, Spain</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p data-i18n="footer.copyright">© 2026 Anastasia Kalentiev · Spain Expert. All rights reserved.</p>
+                <p data-i18n="footer.license">Licensed Administrative Manager · Málaga</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="float-cta">
+        <a href="tel:+34622267919" class="float-btn phone" aria-label="Call">📞</a>
+        <a href="https://wa.me/34622267919" class="float-btn wa" aria-label="WhatsApp">💬</a>
+    </div>
+
+    <script>
+    // ═══════════════════════════════════════════════════════════
+    // TRADUCCIONES COMPLETAS - EN / RU / ES
+    // ═══════════════════════════════════════════════════════════
+    const translations = {
+        en: {
+            "logo.subtitle": "Spain Expert · Málaga",
+            "nav.about": "About",
+            "nav.services": "Services",
+            "nav.journey": "Journey",
+            "nav.pricing": "Pricing",
+            "nav.faq": "FAQ",
+            "nav.contact": "Contact",
+            "nav.bookCall": "Book Call",
+            "nav.whatsapp": "WhatsApp →",
+
+            "hero.eyebrow": "Licensed Administrative Manager · 20 Years",
+            "hero.title": 'Your trusted <span class="gold">immigration & expat</span> partner in Spain — no call centers, no templates, just real expertise.',
+            "hero.description": 'I help expats, freelancers, families and investors navigate Spanish bureaucracy with <strong>personalized, multilingual guidance</strong>. From visas and residence permits to tax filings and international successions.',
+            "hero.cta1": "Schedule Free Consultation →",
+            "hero.cta2": "Explore Services",
+            "hero.stat1": "Years experience",
+            "hero.stat2": "Languages spoken",
+            "hero.stat3": "Cases resolved",
+            "hero.role": 'Immigration <em>&</em> Administrative Manager',
+            "hero.subtitle": "Gestora Administrativa Colegiada",
+            "hero.badge1": "🇪🇸 Spanish Law",
+            "hero.badge2": "🇷🇺 RU / EN / ES",
+            "hero.badge3": "✓ Licensed",
+
+            "marquee.1": 'Residence <em>permits</em>',
+            "marquee.2": 'Golden <em>visa</em>',
+            "marquee.3": 'Non-lucrative <em>visa</em>',
+            "marquee.4": 'Digital <em>nomad</em>',
+            "marquee.5": 'Freelance <em>tax</em>',
+            "marquee.6": 'International <em>succession</em>',
+            "marquee.7": 'Family <em>reunification</em>',
+            "marquee.8": 'Spanish <em>nationality</em>',
+
+            "about.num": "◆ 01 · About Anastasia",
+            "about.title": 'A <em>real person</em>, not a call center.',
+            "about.sub": "For over two decades, I've helped expats from Russia, Europe, the Americas and beyond build their life in Spain.",
+            "about.meta.location.label": "◆ Location",
+            "about.meta.location.value": 'Málaga, <span class="gold">Spain</span>',
+            "about.meta.languages.label": "◆ Languages",
+            "about.meta.languages.value": '<span class="gold">EN · RU · ES</span>',
+            "about.meta.experience.label": "◆ Experience",
+            "about.meta.experience.value": '<span class="gold">20+</span> years',
+            "about.meta.status.label": "◆ Status",
+            "about.meta.status.value": 'Colegiada <span class="gold">✓</span>',
+            "about.heading": 'Expert guidance, <em>one-to-one</em>, adapted to your goals.',
+            "about.text": "With top-tier training in Spanish immigration and administrative law, I combine legal expertise with genuine local knowledge. Every case is handled personally — no delegating to juniors, no automated replies.",
+            "about.quote": '"Legal. Professional. Without unnecessary bureaucracy."',
+            "about.quoteAuthor": "— My working philosophy",
+            "about.value1.title": "Direct contact",
+            "about.value1.text": "You talk to me directly. Not a sales team. Not a chatbot.",
+            "about.value2.title": "Proactive",
+            "about.value2.text": "I anticipate problems before they become emergencies.",
+            "about.value3.title": "Transparent",
+            "about.value3.text": "Clear fees. No hidden costs. Written proposals always.",
+            "about.value4.title": "Specialized",
+            "about.value4.text": "Deep knowledge of expat and Russian-speaking community needs.",
+
+            "services.num": "◆ 02 · Services",
+            "services.title": 'End-to-end <em>expat services.</em>',
+            "services.sub": "From your first visa to your Spanish nationality — I handle every administrative detail of your life in Spain.",
+            "services.1.num": "◆ 01 · Core service",
+            "services.1.title": "Immigration & Residence",
+            "services.1.desc": "Complete visa and residence permit services for all categories — work, investment, digital nomad, family reunification, non-lucrative, and Spanish nationality applications.",
+            "services.1.f1": "Visa applications",
+            "services.1.f2": "TIE renewals",
+            "services.1.f3": "Golden visa",
+            "services.1.f4": "Digital nomad",
+            "services.1.f5": "Nationality",
+            "services.1.f6": "Extraordinary regularization",
+            "services.2.num": "◆ 02",
+            "services.2.title": "Freelance & Tax",
+            "services.2.desc": "Full autónomo registration and ongoing tax compliance for expat professionals.",
+            "services.2.f1": "Autónomo setup",
+            "services.2.f2": "IRPF returns",
+            "services.2.f3": "Non-resident tax",
+            "services.3.num": "◆ 03",
+            "services.3.title": "Property & Succession",
+            "services.3.desc": "Legal support for property purchases, rentals and international inheritance cases.",
+            "services.3.f1": "Purchase support",
+            "services.3.f2": "International wills",
+            "services.3.f3": "European succession",
+            "services.4.num": "◆ 04",
+            "services.4.title": "Vehicles & Driving",
+            "services.4.desc": "Vehicle imports, ownership transfers and foreign license exchanges.",
+            "services.4.f1": "Import registration",
+            "services.4.f2": "License exchange",
+            "services.4.f3": "ITV assistance",
+            "services.5.num": "◆ 05",
+            "services.5.title": "Business & Corporate",
+            "services.5.desc": "Company formation, licenses and ongoing administrative support for entrepreneurs.",
+            "services.5.f1": "SL incorporation",
+            "services.5.f2": "Business licenses",
+            "services.5.f3": "Corporate tax",
+            "services.6.num": "◆ 06",
+            "services.6.title": "Family & Daily Life",
+            "services.6.desc": "Support for marriage, birth certificates, healthcare, and settling your family.",
+            "services.6.f1": "Family reunification",
+            "services.6.f2": "Healthcare setup",
+            "services.6.f3": "Empadronamiento",
+            "services.7.num": "◆ 07",
+            "services.7.title": "Administrative General",
+            "services.7.desc": "Notarial coordination, digital certificates, and response to official notifications.",
+            "services.7.f1": "Digital certificates",
+            "services.7.f2": "Notary coordination",
+            "services.7.f3": "Appeals & fines",
+
+            "journey.num": "◆ 03 · Your Journey",
+            "journey.title": 'From first call to <em>full settlement.</em>',
+            "journey.sub": "A clear, proven process I've refined over 20 years helping expats relocate to Spain.",
+            "journey.step1.tag": "Step 01",
+            "journey.step1.title": "Free Initial Consultation",
+            "journey.step1.text": "We discuss your situation, goals and timeline. I assess eligibility and outline the best pathway — with no obligation and no sales pressure.",
+            "journey.step1.duration": "⏱ 30-45 minutes",
+            "journey.step2.tag": "Step 02",
+            "journey.step2.title": "Written Proposal & Strategy",
+            "journey.step2.text": "You receive a detailed written proposal with the legal strategy, required documents, timeline and transparent fees. You decide before we proceed.",
+            "journey.step2.duration": "⏱ 2-5 days",
+            "journey.step3.tag": "Step 03",
+            "journey.step3.title": "Document Preparation",
+            "journey.step3.text": "I compile, review and prepare all required documentation, including translations, apostilles and legalization where needed.",
+            "journey.step3.duration": "⏱ 1-3 weeks",
+            "journey.step4.tag": "Step 04",
+            "journey.step4.title": "Submission & Tracking",
+            "journey.step4.text": "I submit your application electronically, track its progress, and handle any official requests for additional information.",
+            "journey.step4.duration": "⏱ 1-6 months",
+            "journey.step5.tag": "Step 05",
+            "journey.step5.title": "Approval & Full Integration",
+            "journey.step5.text": "Once approved, I assist with your arrival, NIE/TIE, bank account, empadronamiento and any other settlement tasks — then remain available for renewals, taxes and life in Spain.",
+            "journey.step5.duration": "⏱ Ongoing relationship",
+
+            "testimonials.num": "◆ 04 · Client Stories",
+            "testimonials.title": 'Trusted by <em>expats worldwide.</em>',
+            "testimonials.sub": "Real stories from clients across Russia, Europe, the Americas and beyond who made Spain their home with my help.",
+            "testimonials.1.text": '"Anastasia made our relocation from Moscow completely smooth. Her knowledge of both Russian and Spanish systems, combined with her personal approach, saved us months of confusion. Our residence permits were approved in record time. She didn\'t just handle paperwork — she became our trusted advisor in Spain."',
+            "testimonials.1.name": "Alexei & Katya",
+            "testimonials.1.role": "Family relocation · Moscow → Marbella",
+            "testimonials.2.text": '"As a freelancer from London, Spanish tax requirements felt impossible. Anastasia handled my autónomo registration and every quarterly filing perfectly. Professional, responsive, and clear in English."',
+            "testimonials.2.name": "James Wilson",
+            "testimonials.2.role": "Freelance consultant · UK",
+            "testimonials.3.text": '"We bought property in Marbella as investment but knew nothing about Spanish inheritance law. Anastasia explained everything clearly and set up the right structures to protect our family."',
+            "testimonials.3.name": "Michael & Rachel",
+            "testimonials.3.role": "Property investors · USA",
+            "testimonials.4.text": '"The digital nomad visa seemed impossible until I found Anastasia. She guided me through every document and even helped with empadronamiento. Now living my dream in Málaga!"',
+            "testimonials.4.name": "Sophie Bauer",
+            "testimonials.4.role": "Digital nomad · Germany",
+            "testimonials.5.text": '"After years navigating Spanish bureaucracy on my own, I found Anastasia. Her knowledge of the system and personalized approach made all the difference. Totally recommended!"',
+            "testimonials.5.name": "Laura Martínez",
+            "testimonials.5.role": "Residence renewal · Argentina",
+            "testimonials.6.text": '"Setting up my business in Spain was daunting, but Anastasia handled everything — company formation, licensing, taxes. Her ongoing support is invaluable as I grow."',
+            "testimonials.6.name": "Peter van der Berg",
+            "testimonials.6.role": "Entrepreneur · Netherlands",
+
+            "languages.num": "◆ Multilingual Service",
+            "languages.title": 'We speak <em>your language.</em>',
+            "languages.sub": "Real expertise in three languages — no Google Translate, no misunderstandings on legal matters.",
+            "languages.en": "Full professional proficiency",
+            "languages.ru": "Native · Specialized in RU expats",
+            "languages.es": "Professional · Legal & admin",
+
+            "pricing.num": "◆ 05 · Transparent Pricing",
+            "pricing.title": 'Estimate your <em>service cost.</em>',
+            "pricing.sub": "Use my calculator for a preliminary estimate. Final pricing is always confirmed in writing before any work begins.",
+            "pricing.formTitle": "Tell me about your case",
+            "pricing.formSub": "Get an instant estimate based on your needs.",
+            "pricing.serviceLabel": "Service type",
+            "pricing.selectService": "Select a service...",
+            "pricing.opt.residence": "Residence Permit (TIE)",
+            "pricing.opt.golden": "Golden Visa",
+            "pricing.opt.nomad": "Digital Nomad Visa",
+            "pricing.opt.nonlucrative": "Non-Lucrative Visa",
+            "pricing.opt.freelance": "Freelance (Autónomo) Setup",
+            "pricing.opt.property": "Property Purchase Support",
+            "pricing.opt.company": "Company Formation (SL)",
+            "pricing.opt.nationality": "Spanish Nationality",
+            "pricing.opt.succession": "International Succession",
+            "pricing.opt.family": "Family Reunification",
+            "pricing.complexityLabel": "Complexity",
+            "pricing.complexity.standard": "Standard",
+            "pricing.complexity.complex": "Complex case",
+            "pricing.complexity.urgent": "Urgent processing",
+            "pricing.applicantsLabel": "Applicants",
+            "pricing.calculate": "Calculate Estimate →",
+            "pricing.resultLabel": "◆ Estimated fee",
+            "pricing.defaultNote": "Professional service fee only. Government taxes and fees billed separately.",
+            "pricing.default.1": "Select a service above to see pricing estimate",
+            "pricing.default.2": "All prices include document preparation",
+            "pricing.default.3": "Government fees billed separately",
+            "pricing.default.4": "Free initial consultation included",
+            "pricing.default.5": "Written proposal before any commitment",
+            "pricing.note.residence": "Complete residence permit application including document review, submission and follow-up with the Immigration Office.",
+            "pricing.note.golden": "Golden visa investment-based residence permit — includes investment structuring advice and all filings.",
+            "pricing.note.nomad": "Digital nomad visa for remote workers — includes employment verification and tax residency advice.",
+            "pricing.note.nonlucrative": "Non-lucrative visa for retirees and passive income holders — financial documentation review included.",
+            "pricing.note.freelance": "Full autónomo setup: registration with Hacienda and Social Security, first quarterly filing included.",
+            "pricing.note.property": "Legal review of purchase, contract assistance, NIE coordination, and utility setup.",
+            "pricing.note.company": "SL company formation, NIF, Mercantile Registry, and initial tax registrations.",
+            "pricing.note.nationality": "Spanish nationality application — complete preparation and submission to the Ministry of Justice.",
+            "pricing.note.succession": "International inheritance handling — cross-border coordination, Spanish filings, and property transfer.",
+            "pricing.note.family": "Family reunification permit — supporting documentation preparation and submission.",
+            "pricing.result.1": "Professional fee: €",
+            "pricing.result.2": "Government taxes and fees: billed separately",
+            "pricing.result.3": "Translation and apostille: if required",
+            "pricing.result.4": "Free initial consultation included",
+            "pricing.result.5": "Written proposal before any commitment",
+            "pricing.result.6": "Ongoing support available after completion",
+
+            "certs.num": "◆ 06 · Credentials",
+            "certs.title": 'Licensed, <em>insured</em>, trusted.',
+            "certs.1.title": "Licensed Professional",
+            "certs.1.text": "Registered Administrative Manager with official colegiación",
+            "certs.2.title": "Legal Compliance",
+            "certs.2.text": "Full compliance with Spanish administrative and immigration law",
+            "certs.3.title": "Professional Insurance",
+            "certs.3.text": "Liability insurance covering all administrative services",
+            "certs.4.title": "Professional Network",
+            "certs.4.text": "Connected with notaries, lawyers and government offices",
+
+            "faq.num": "◆ 07 · Frequently Asked",
+            "faq.title": 'Common <em>questions,</em> clear answers.',
+            "faq.1.q": "Is the initial consultation really free?",
+            "faq.1.a": "Yes, completely free and without obligation. It lasts 30-45 minutes and can be done by phone, WhatsApp video call, or in person at my Málaga office. The goal is to understand your situation, assess eligibility, and outline the best legal pathway — so you can decide with full information.",
+            "faq.2.q": "Do you work with clients outside Málaga?",
+            "faq.2.a": "Yes. Most Spanish immigration and administrative procedures can be handled entirely online via the official electronic registry. I work with clients across all of Spain and with international clients who haven't even arrived yet. Physical presence is only required for specific procedures like TIE fingerprinting.",
+            "faq.3.q": "How do your fees compare to big law firms?",
+            "faq.3.a": "Typically 30-50% lower than large firms because my model is lean — you work directly with me, the licensed professional handling your case, not with a junior lawyer or paralegal. You get senior-level expertise without paying for office overhead or partner profits.",
+            "faq.4.q": "What's the difference between a gestor and a lawyer?",
+            "faq.4.a": 'A "gestor administrativo colegiado" is a licensed administrative professional with specific state-recognized credentials to represent clients before Spanish public administrations. For most immigration, tax, vehicle, and corporate filings, a gestor is the right professional — and typically faster and more affordable than a lawyer. For litigation or court procedures, you would need an abogado.',
+            "faq.5.q": "Can you help with the extraordinary regularization process?",
+            "faq.5.a": "Yes. The extraordinary regularization is a time-limited opportunity for migrants already living in Spain to regularize their status. I'm actively assisting clients through this process — it requires specific documentation and timing, so I recommend acting quickly. Contact me for a consultation about your specific situation.",
+            "faq.6.q": "Do you handle international inheritances?",
+            "faq.6.a": "Yes, this is one of my specialties. International succession involves complex interactions between Spanish inheritance law, EU succession regulations, and the laws of the deceased's country of origin. I coordinate with professionals in other jurisdictions when needed and handle Spanish property, tax filings, and succession procedures end-to-end.",
+            "faq.7.q": "How quickly can you respond to my questions?",
+            "faq.7.a": "Clients with an active case receive responses within 24 hours on business days, often much faster. For urgent matters, WhatsApp is the best channel. New inquiries receive a response within 48 hours. I don't use automated chatbots — every reply comes directly from me.",
+
+            "contact.num": "◆ 08 · Get in Touch",
+            "contact.title": 'Ready to <em>start?</em>',
+            "contact.sub": "Book your free consultation today. I respond personally to every inquiry.",
+            "contact.heading": 'Let\'s talk about your <em>case.</em>',
+            "contact.text": "Whether you're planning a move, facing a deadline, or just have questions — I'm here to help. The first consultation is always free and confidential.",
+            "contact.wa.title": "WhatsApp · Direct",
+            "contact.wa.sub": "Fastest response · EN / RU / ES",
+            "contact.phone.title": "Phone",
+            "contact.phone.sub": "Mon-Fri · 9:00-18:00 CET",
+            "contact.email.title": "Email",
+            "contact.email.sub": "Response within 48h",
+            "contact.waBtn": "💬 WhatsApp Anastasia",
+            "contact.formTitle": "Request a consultation",
+            "contact.formSub": "I'll get back to you within 48 hours with a personalized response.",
+            "contact.form.name": "Full name",
+            "contact.form.namePh": "Your name",
+            "contact.form.nationality": "Nationality",
+            "contact.form.nationalityPh": "Country",
+            "contact.form.email": "Email",
+            "contact.form.lang": "Preferred language",
+            "contact.form.langOpt1": "English",
+            "contact.form.langOpt2": "Russian",
+            "contact.form.langOpt3": "Spanish",
+            "contact.form.service": "Service needed",
+            "contact.form.serviceOpt1": "Immigration / Residence",
+            "contact.form.serviceOpt2": "Freelance / Tax",
+            "contact.form.serviceOpt3": "Property / Succession",
+            "contact.form.serviceOpt4": "Business / Corporate",
+            "contact.form.serviceOpt5": "Other",
+            "contact.form.case": "Tell me about your case",
+            "contact.form.casePh": "Brief description...",
+            "contact.form.submit": "Send Request →",
+            "contact.form.success": "Thank you! I will reply within 48 hours.",
+
+            "footer.brand": "Licensed Administrative Manager with 20+ years of experience. Immigration, tax and administrative services for expats in Spain. Bilingual EN / RU / ES.",
+            "footer.services.title": "◆ Services",
+            "footer.services.1": "Immigration",
+            "footer.services.2": "Freelance & Tax",
+            "footer.services.3": "Property",
+            "footer.services.4": "Business",
+            "footer.services.5": "Succession",
+            "footer.navigate.title": "◆ Navigate",
+            "footer.navigate.1": "About",
+            "footer.navigate.2": "Journey",
+            "footer.navigate.3": "Pricing",
+            "footer.navigate.4": "FAQ",
+            "footer.navigate.5": "Contact",
+            "footer.contact.title": "◆ Contact",
+            "footer.contact.location": "Málaga, Spain",
+            "footer.copyright": "© 2026 Anastasia Kalentiev · Spain Expert. All rights reserved.",
+            "footer.license": "Licensed Administrative Manager · Málaga"
+        },
+
+        ru: {
+            "logo.subtitle": "Эксперт по Испании · Малага",
+            "nav.about": "Обо мне",
+            "nav.services": "Услуги",
+            "nav.journey": "Процесс",
+            "nav.pricing": "Цены",
+            "nav.faq": "Вопросы",
+            "nav.contact": "Контакты",
+            "nav.bookCall": "Записаться",
+            "nav.whatsapp": "WhatsApp →",
+
+            "hero.eyebrow": "Лицензированный административный управляющий · 20 лет опыта",
+            "hero.title": 'Ваш надёжный партнёр по <span class="gold">иммиграции и жизни в Испании</span> — без колл-центров и шаблонов, только реальный опыт.',
+            "hero.description": 'Я помогаю экспатам, фрилансерам, семьям и инвесторам ориентироваться в испанской бюрократии с <strong>персональным многоязычным сопровождением</strong>. От виз и ВНЖ до налогов и международных наследств.',
+            "hero.cta1": "Бесплатная консультация →",
+            "hero.cta2": "Все услуги",
+            "hero.stat1": "Лет опыта",
+            "hero.stat2": "Языка",
+            "hero.stat3": "Завершённых дел",
+            "hero.role": 'Менеджер по <em>иммиграции</em> и административным вопросам',
+            "hero.subtitle": "Colegiada · Член коллегии",
+            "hero.badge1": "🇪🇸 Испанское право",
+            "hero.badge2": "🇷🇺 RU / EN / ES",
+            "hero.badge3": "✓ Лицензия",
+
+            "marquee.1": 'Вид на <em>жительство</em>',
+            "marquee.2": 'Золотая <em>виза</em>',
+            "marquee.3": 'Виза <em>без права на работу</em>',
+            "marquee.4": 'Виза <em>цифрового кочевника</em>',
+            "marquee.5": 'Налоги <em>фрилансеров</em>',
+            "marquee.6": 'Международное <em>наследство</em>',
+            "marquee.7": 'Воссоединение <em>семьи</em>',
+            "marquee.8": 'Испанское <em>гражданство</em>',
+
+            "about.num": "◆ 01 · Об Анастасии",
+            "about.title": '<em>Живой человек</em>, а не колл-центр.',
+            "about.sub": "Более двадцати лет я помогаю экспатам из России, Европы, Америки и других стран обустроить жизнь в Испании.",
+            "about.meta.location.label": "◆ Местоположение",
+            "about.meta.location.value": 'Малага, <span class="gold">Испания</span>',
+            "about.meta.languages.label": "◆ Языки",
+            "about.meta.languages.value": '<span class="gold">RU · EN · ES</span>',
+            "about.meta.experience.label": "◆ Опыт",
+            "about.meta.experience.value": '<span class="gold">20+</span> лет',
+            "about.meta.status.label": "◆ Статус",
+            "about.meta.status.value": 'Член коллегии <span class="gold">✓</span>',
+            "about.heading": 'Экспертное сопровождение, <em>один на один</em>, под ваши цели.',
+            "about.text": "Первоклассная подготовка в области испанского иммиграционного и административного права сочетается с настоящим знанием местных реалий. Каждое дело веду лично — без передачи помощникам и автоматических ответов.",
+            "about.quote": '"Законно. Профессионально. Без лишней бюрократии."',
+            "about.quoteAuthor": "— Мой принцип работы",
+            "about.value1.title": "Прямой контакт",
+            "about.value1.text": "Вы общаетесь напрямую со мной. Не с отделом продаж. Не с чат-ботом.",
+            "about.value2.title": "Проактивность",
+            "about.value2.text": "Предупреждаю проблемы до того, как они станут срочными.",
+            "about.value3.title": "Прозрачность",
+            "about.value3.text": "Чёткие цены. Без скрытых платежей. Всегда письменное предложение.",
+            "about.value4.title": "Специализация",
+            "about.value4.text": "Глубокое знание потребностей экспатов и русскоязычного сообщества.",
+
+            "services.num": "◆ 02 · Услуги",
+            "services.title": 'Полный цикл <em>услуг для экспатов.</em>',
+            "services.sub": "От первой визы до испанского гражданства — я веду каждую административную деталь вашей жизни в Испании.",
+            "services.1.num": "◆ 01 · Ключевая услуга",
+            "services.1.title": "Иммиграция и ВНЖ",
+            "services.1.desc": "Полный спектр виз и видов на жительство всех категорий — рабочие, инвестиционные, цифровой кочевник, воссоединение семьи, без права на работу, а также заявки на испанское гражданство.",
+            "services.1.f1": "Визовые заявки",
+            "services.1.f2": "Продление TIE",
+            "services.1.f3": "Золотая виза",
+            "services.1.f4": "Цифровой кочевник",
+            "services.1.f5": "Гражданство",
+            "services.1.f6": "Чрезвычайная легализация",
+            "services.2.num": "◆ 02",
+            "services.2.title": "Фриланс и налоги",
+            "services.2.desc": "Полная регистрация в качестве autónomo и постоянное налоговое сопровождение для иностранных специалистов.",
+            "services.2.f1": "Регистрация autónomo",
+            "services.2.f2": "Декларации IRPF",
+            "services.2.f3": "Налог нерезидента",
+            "services.3.num": "◆ 03",
+            "services.3.title": "Недвижимость и наследство",
+            "services.3.desc": "Юридическое сопровождение покупки недвижимости, аренды и международных наследственных дел.",
+            "services.3.f1": "Сопровождение покупки",
+            "services.3.f2": "Международные завещания",
+            "services.3.f3": "Европейское наследование",
+            "services.4.num": "◆ 04",
+            "services.4.title": "Автомобили и вождение",
+            "services.4.desc": "Импорт автомобилей, переоформление и обмен иностранных водительских прав.",
+            "services.4.f1": "Регистрация импорта",
+            "services.4.f2": "Обмен прав",
+            "services.4.f3": "Помощь с ITV",
+            "services.5.num": "◆ 05",
+            "services.5.title": "Бизнес и компании",
+            "services.5.desc": "Регистрация компаний, лицензии и постоянное административное сопровождение для предпринимателей.",
+            "services.5.f1": "Регистрация SL",
+            "services.5.f2": "Бизнес-лицензии",
+            "services.5.f3": "Корпоративный налог",
+            "services.6.num": "◆ 06",
+            "services.6.title": "Семья и быт",
+            "services.6.desc": "Сопровождение брака, свидетельств о рождении, медицинского обслуживания и обустройства семьи.",
+            "services.6.f1": "Воссоединение семьи",
+            "services.6.f2": "Медицинское страхование",
+            "services.6.f3": "Прописка (empadronamiento)",
+            "services.7.num": "◆ 07",
+            "services.7.title": "Общие административные услуги",
+            "services.7.desc": "Нотариальное сопровождение, цифровые сертификаты и ответы на официальные уведомления.",
+            "services.7.f1": "Цифровые сертификаты",
+            "services.7.f2": "Нотариальное сопровождение",
+            "services.7.f3": "Обжалования и штрафы",
+
+            "journey.num": "◆ 03 · Ваш путь",
+            "journey.title": 'От первого звонка до <em>полного обустройства.</em>',
+            "journey.sub": "Чёткий проверенный процесс, который я оттачивала 20 лет, помогая экспатам переезжать в Испанию.",
+            "journey.step1.tag": "Шаг 01",
+            "journey.step1.title": "Бесплатная первичная консультация",
+            "journey.step1.text": "Обсуждаем вашу ситуацию, цели и сроки. Я оцениваю право на процедуру и предлагаю оптимальный путь — без обязательств и давления.",
+            "journey.step1.duration": "⏱ 30-45 минут",
+            "journey.step2.tag": "Шаг 02",
+            "journey.step2.title": "Письменное предложение и стратегия",
+            "journey.step2.text": "Вы получаете детальное письменное предложение с юридической стратегией, необходимыми документами, сроками и прозрачными ценами. Решение — за вами.",
+            "journey.step2.duration": "⏱ 2-5 дней",
+            "journey.step3.tag": "Шаг 03",
+            "journey.step3.title": "Подготовка документов",
+            "journey.step3.text": "Собираю, проверяю и готовлю все необходимые документы, включая переводы, апостили и легализацию.",
+            "journey.step3.duration": "⏱ 1-3 недели",
+            "journey.step4.tag": "Шаг 04",
+            "journey.step4.title": "Подача и отслеживание",
+            "journey.step4.text": "Подаю заявку электронно, отслеживаю её прохождение и обрабатываю любые официальные запросы дополнительной информации.",
+            "journey.step4.duration": "⏱ 1-6 месяцев",
+            "journey.step5.tag": "Шаг 05",
+            "journey.step5.title": "Одобрение и полная интеграция",
+            "journey.step5.text": "После одобрения помогаю с прибытием, NIE/TIE, открытием банковского счёта, пропиской и другими задачами — и остаюсь доступна для продлений, налогов и жизни в Испании.",
+            "journey.step5.duration": "⏱ Постоянное сопровождение",
+
+            "testimonials.num": "◆ 04 · Истории клиентов",
+            "testimonials.title": 'Доверие <em>экспатов со всего мира.</em>',
+            "testimonials.sub": "Реальные истории клиентов из России, Европы, Америки и других стран, которые сделали Испанию своим домом с моей помощью.",
+            "testimonials.1.text": '"Анастасия сделала наш переезд из Москвы абсолютно гладким. Знание как российской, так и испанской систем в сочетании с личным подходом сэкономило нам месяцы путаницы. ВНЖ одобрили в рекордные сроки. Она не просто занималась документами — она стала нашим доверенным советником в Испании."',
+            "testimonials.1.name": "Алексей и Катя",
+            "testimonials.1.role": "Семейный переезд · Москва → Марбелья",
+            "testimonials.2.text": '"Как фрилансер из Лондона, я считал испанские налоговые требования невозможными. Анастасия провела регистрацию autónomo и каждую квартальную декларацию безупречно. Профессионально, отзывчиво, на понятном английском."',
+            "testimonials.2.name": "Джеймс Уилсон",
+            "testimonials.2.role": "Фриланс-консультант · Великобритания",
+            "testimonials.3.text": '"Мы купили недвижимость в Марбелье как инвестицию, но ничего не знали об испанском наследственном праве. Анастасия всё понятно объяснила и выстроила правильные структуры для защиты семьи."',
+            "testimonials.3.name": "Майкл и Рейчел",
+            "testimonials.3.role": "Инвесторы в недвижимость · США",
+            "testimonials.4.text": '"Виза цифрового кочевника казалась невозможной, пока я не нашла Анастасию. Она провела меня через каждый документ и даже помогла с пропиской. Теперь живу своей мечтой в Малаге!"',
+            "testimonials.4.name": "Софи Бауэр",
+            "testimonials.4.role": "Цифровой кочевник · Германия",
+            "testimonials.5.text": '"После многих лет самостоятельной борьбы с испанской бюрократией я нашла Анастасию. Её знание системы и персональный подход изменили всё. Рекомендую без сомнений!"',
+            "testimonials.5.name": "Лаура Мартинес",
+            "testimonials.5.role": "Продление ВНЖ · Аргентина",
+            "testimonials.6.text": '"Открытие бизнеса в Испании казалось пугающим, но Анастасия взяла на себя всё — регистрацию компании, лицензии, налоги. Её постоянное сопровождение бесценно по мере роста."',
+            "testimonials.6.name": "Питер ван дер Берг",
+            "testimonials.6.role": "Предприниматель · Нидерланды",
+
+            "languages.num": "◆ Многоязычный сервис",
+            "languages.title": 'Мы говорим на <em>вашем языке.</em>',
+            "languages.sub": "Настоящая экспертиза на трёх языках — без Google Translate и недопонимания в юридических вопросах.",
+            "languages.en": "Полное профессиональное владение",
+            "languages.ru": "Родной · Специализация на русскоязычных экспатах",
+            "languages.es": "Профессиональный · Юридический и административный",
+
+            "pricing.num": "◆ 05 · Прозрачные цены",
+            "pricing.title": 'Рассчитайте <em>стоимость услуги.</em>',
+            "pricing.sub": "Используйте калькулятор для предварительной оценки. Окончательная цена всегда подтверждается письменно до начала работы.",
+            "pricing.formTitle": "Расскажите о вашем деле",
+            "pricing.formSub": "Получите мгновенную оценку ваших потребностей.",
+            "pricing.serviceLabel": "Тип услуги",
+            "pricing.selectService": "Выберите услугу...",
+            "pricing.opt.residence": "Вид на жительство (TIE)",
+            "pricing.opt.golden": "Золотая виза",
+            "pricing.opt.nomad": "Виза цифрового кочевника",
+            "pricing.opt.nonlucrative": "Виза без права на работу",
+            "pricing.opt.freelance": "Регистрация фрилансера (Autónomo)",
+            "pricing.opt.property": "Сопровождение покупки недвижимости",
+            "pricing.opt.company": "Регистрация компании (SL)",
+            "pricing.opt.nationality": "Испанское гражданство",
+            "pricing.opt.succession": "Международное наследство",
+            "pricing.opt.family": "Воссоединение семьи",
+            "pricing.complexityLabel": "Сложность",
+            "pricing.complexity.standard": "Стандартная",
+            "pricing.complexity.complex": "Сложное дело",
+            "pricing.complexity.urgent": "Срочная обработка",
+            "pricing.applicantsLabel": "Заявители",
+            "pricing.calculate": "Рассчитать стоимость →",
+            "pricing.resultLabel": "◆ Оценка стоимости",
+            "pricing.defaultNote": "Только гонорар специалиста. Государственные налоги и пошлины оплачиваются отдельно.",
+            "pricing.default.1": "Выберите услугу выше для расчёта стоимости",
+            "pricing.default.2": "Все цены включают подготовку документов",
+            "pricing.default.3": "Государственные пошлины оплачиваются отдельно",
+            "pricing.default.4": "Бесплатная первичная консультация включена",
+            "pricing.default.5": "Письменное предложение до обязательств",
+            "pricing.note.residence": "Полная заявка на ВНЖ, включая проверку документов, подачу и сопровождение в иммиграционной службе.",
+            "pricing.note.golden": "ВНЖ по золотой визе на основе инвестиций — включает консультации по структуре инвестиций и все подачи.",
+            "pricing.note.nomad": "Виза цифрового кочевника для удалённых работников — включает подтверждение занятости и консультации по налоговому резидентству.",
+            "pricing.note.nonlucrative": "Виза без права на работу для пенсионеров и получателей пассивного дохода — проверка финансовой документации включена.",
+            "pricing.note.freelance": "Полная регистрация autónomo: постановка на учёт в Hacienda и Соцстрахе, первая квартальная декларация включена.",
+            "pricing.note.property": "Юридическая проверка покупки, сопровождение договора, получение NIE, подключение коммунальных услуг.",
+            "pricing.note.company": "Регистрация SL, NIF, Торговый реестр и первичные налоговые регистрации.",
+            "pricing.note.nationality": "Заявка на испанское гражданство — полная подготовка и подача в Министерство юстиции.",
+            "pricing.note.succession": "Международное наследование — трансграничная координация, испанские подачи и переоформление недвижимости.",
+            "pricing.note.family": "Разрешение на воссоединение семьи — подготовка и подача сопроводительной документации.",
+            "pricing.result.1": "Гонорар: €",
+            "pricing.result.2": "Государственные налоги и пошлины: отдельно",
+            "pricing.result.3": "Перевод и апостиль: при необходимости",
+            "pricing.result.4": "Бесплатная консультация включена",
+            "pricing.result.5": "Письменное предложение до начала",
+            "pricing.result.6": "Постоянное сопровождение после завершения",
+
+            "certs.num": "◆ 06 · Квалификация",
+            "certs.title": 'Лицензия, <em>страхование</em>, доверие.',
+            "certs.1.title": "Лицензированный специалист",
+            "certs.1.text": "Зарегистрированный административный управляющий с официальной коллегиацией",
+            "certs.2.title": "Правовое соответствие",
+            "certs.2.text": "Полное соответствие испанскому административному и иммиграционному праву",
+            "certs.3.title": "Профессиональное страхование",
+            "certs.3.text": "Страхование ответственности для всех административных услуг",
+            "certs.4.title": "Профессиональная сеть",
+            "certs.4.text": "Связи с нотариусами, юристами и госорганами",
+
+            "faq.num": "◆ 07 · Частые вопросы",
+            "faq.title": 'Распространённые <em>вопросы,</em> чёткие ответы.',
+            "faq.1.q": "Первичная консультация действительно бесплатна?",
+            "faq.1.a": "Да, полностью бесплатно и без обязательств. Длится 30-45 минут и может проводиться по телефону, видеозвонку WhatsApp или лично в моём офисе в Малаге. Цель — понять вашу ситуацию, оценить право на процедуру и наметить оптимальный путь — чтобы вы могли принять решение с полной информацией.",
+            "faq.2.q": "Работаете ли вы с клиентами за пределами Малаги?",
+            "faq.2.a": "Да. Большинство испанских иммиграционных и административных процедур можно провести полностью онлайн через официальный электронный реестр. Я работаю с клиентами по всей Испании и с международными клиентами, которые ещё даже не приехали. Физическое присутствие требуется только для конкретных процедур, таких как сдача отпечатков для TIE.",
+            "faq.3.q": "Как ваши цены соотносятся с крупными юридическими фирмами?",
+            "faq.3.a": "Обычно на 30-50% ниже, чем в крупных фирмах, потому что моя модель компактна — вы работаете напрямую со мной, лицензированным специалистом, ведущим ваше дело, а не с помощником юриста или параюристом. Вы получаете экспертизу старшего уровня без оплаты офисных расходов и партнёрских прибылей.",
+            "faq.4.q": "В чём разница между gestor и юристом (abogado)?",
+            "faq.4.a": '"Gestor administrativo colegiado" — это лицензированный административный специалист с особыми государственными полномочиями представлять клиентов в испанских государственных органах. Для большинства иммиграционных, налоговых, автомобильных и корпоративных подач gestor — правильный специалист, обычно более быстрый и доступный, чем юрист. Для судебных процессов вам потребуется abogado.',
+            "faq.5.q": "Можете ли вы помочь с процессом чрезвычайной легализации?",
+            "faq.5.a": "Да. Чрезвычайная легализация — это ограниченная по времени возможность для мигрантов, уже проживающих в Испании, узаконить свой статус. Я активно помогаю клиентам в этом процессе — он требует специфических документов и сроков, поэтому рекомендую действовать быстро. Свяжитесь со мной для консультации по вашей конкретной ситуации.",
+            "faq.6.q": "Занимаетесь ли вы международными наследствами?",
+            "faq.6.a": "Да, это одна из моих специализаций. Международное наследование включает сложные взаимодействия между испанским наследственным правом, правилами ЕС о наследовании и законами страны происхождения умершего. Я координируюсь со специалистами в других юрисдикциях при необходимости и веду испанскую недвижимость, налоговые подачи и наследственные процедуры от начала до конца.",
+            "faq.7.q": "Как быстро вы отвечаете на мои вопросы?",
+            "faq.7.a": "Клиенты с активным делом получают ответы в течение 24 часов в рабочие дни, часто намного быстрее. Для срочных вопросов лучший канал — WhatsApp. Новые обращения получают ответ в течение 48 часов. Я не использую автоматических чат-ботов — каждый ответ приходит лично от меня.",
+
+            "contact.num": "◆ 08 · Связаться со мной",
+            "contact.title": 'Готовы <em>начать?</em>',
+            "contact.sub": "Запишитесь на бесплатную консультацию сегодня. Я лично отвечаю на каждое обращение.",
+            "contact.heading": 'Давайте обсудим <em>ваше дело.</em>',
+            "contact.text": "Планируете ли вы переезд, столкнулись со срочным сроком или просто есть вопросы — я здесь, чтобы помочь. Первая консультация всегда бесплатна и конфиденциальна.",
+            "contact.wa.title": "WhatsApp · Напрямую",
+            "contact.wa.sub": "Самый быстрый ответ · RU / EN / ES",
+            "contact.phone.title": "Телефон",
+            "contact.phone.sub": "Пн-Пт · 9:00-18:00 CET",
+            "contact.email.title": "Эл. почта",
+            "contact.email.sub": "Ответ в течение 48 часов",
+            "contact.waBtn": "💬 WhatsApp Анастасия",
+            "contact.formTitle": "Запросить консультацию",
+            "contact.formSub": "Отвечу вам в течение 48 часов с персональным ответом.",
+            "contact.form.name": "Полное имя",
+            "contact.form.namePh": "Ваше имя",
+            "contact.form.nationality": "Гражданство",
+            "contact.form.nationalityPh": "Страна",
+            "contact.form.email": "Эл. почта",
+            "contact.form.lang": "Предпочтительный язык",
+            "contact.form.langOpt1": "Английский",
+            "contact.form.langOpt2": "Русский",
+            "contact.form.langOpt3": "Испанский",
+            "contact.form.service": "Необходимая услуга",
+            "contact.form.serviceOpt1": "Иммиграция / ВНЖ",
+            "contact.form.serviceOpt2": "Фриланс / Налоги",
+            "contact.form.serviceOpt3": "Недвижимость / Наследство",
+            "contact.form.serviceOpt4": "Бизнес / Компании",
+            "contact.form.serviceOpt5": "Другое",
+            "contact.form.case": "Расскажите о вашем деле",
+            "contact.form.casePh": "Краткое описание...",
+            "contact.form.submit": "Отправить запрос →",
+            "contact.form.success": "Спасибо! Отвечу в течение 48 часов.",
+
+            "footer.brand": "Лицензированный административный управляющий с более чем 20-летним опытом. Иммиграционные, налоговые и административные услуги для экспатов в Испании. Двуязычно RU / EN / ES.",
+            "footer.services.title": "◆ Услуги",
+            "footer.services.1": "Иммиграция",
+            "footer.services.2": "Фриланс и налоги",
+            "footer.services.3": "Недвижимость",
+            "footer.services.4": "Бизнес",
+            "footer.services.5": "Наследство",
+            "footer.navigate.title": "◆ Навигация",
+            "footer.navigate.1": "Обо мне",
+            "footer.navigate.2": "Процесс",
+            "footer.navigate.3": "Цены",
+            "footer.navigate.4": "Вопросы",
+            "footer.navigate.5": "Контакты",
+            "footer.contact.title": "◆ Контакты",
+            "footer.contact.location": "Малага, Испания",
+            "footer.copyright": "© 2026 Анастасия Калентьева · Spain Expert. Все права защищены.",
+            "footer.license": "Лицензированный административный управляющий · Малага"
+        },
+
+        es: {
+            "logo.subtitle": "Experta en España · Málaga",
+            "nav.about": "Sobre mí",
+            "nav.services": "Servicios",
+            "nav.journey": "Proceso",
+            "nav.pricing": "Precios",
+            "nav.faq": "FAQ",
+            "nav.contact": "Contacto",
+            "nav.bookCall": "Reservar cita",
+            "nav.whatsapp": "WhatsApp →",
+
+            "hero.eyebrow": "Gestora Administrativa Colegiada · 20 años",
+            "hero.title": 'Tu <span class="gold">experta en inmigración y expatriación</span> de confianza en España — sin call centers, sin plantillas, solo experiencia real.',
+            "hero.description": 'Ayudo a expats, autónomos, familias e inversores a navegar la burocracia española con <strong>asesoramiento personalizado y multilingüe</strong>. Desde visados y permisos de residencia hasta declaraciones fiscales y sucesiones internacionales.',
+            "hero.cta1": "Consulta gratuita →",
+            "hero.cta2": "Ver servicios",
+            "hero.stat1": "Años de experiencia",
+            "hero.stat2": "Idiomas",
+            "hero.stat3": "Casos resueltos",
+            "hero.role": 'Gestora de <em>Inmigración</em> y Administrativa',
+            "hero.subtitle": "Gestora Administrativa Colegiada",
+            "hero.badge1": "🇪🇸 Derecho español",
+            "hero.badge2": "🇷🇺 RU / EN / ES",
+            "hero.badge3": "✓ Colegiada",
+
+            "marquee.1": 'Permisos de <em>residencia</em>',
+            "marquee.2": 'Golden <em>visa</em>',
+            "marquee.3": 'Visa <em>no lucrativa</em>',
+            "marquee.4": 'Nómada <em>digital</em>',
+            "marquee.5": 'Fiscalidad de <em>autónomos</em>',
+            "marquee.6": 'Sucesión <em>internacional</em>',
+            "marquee.7": 'Reagrupación <em>familiar</em>',
+            "marquee.8": 'Nacionalidad <em>española</em>',
+
+            "about.num": "◆ 01 · Sobre Anastasia",
+            "about.title": 'Una <em>persona real</em>, no un call center.',
+            "about.sub": "Durante más de dos décadas he ayudado a expats de Rusia, Europa, América y otros lugares a construir su vida en España.",
+            "about.meta.location.label": "◆ Ubicación",
+            "about.meta.location.value": 'Málaga, <span class="gold">España</span>',
+            "about.meta.languages.label": "◆ Idiomas",
+            "about.meta.languages.value": '<span class="gold">ES · RU · EN</span>',
+            "about.meta.experience.label": "◆ Experiencia",
+            "about.meta.experience.value": '<span class="gold">20+</span> años',
+            "about.meta.status.label": "◆ Estado",
+            "about.meta.status.value": 'Colegiada <span class="gold">✓</span>',
+            "about.heading": 'Asesoramiento experto, <em>uno a uno</em>, adaptado a tus objetivos.',
+            "about.text": "Con formación de primer nivel en derecho de inmigración y administrativo español, combino experiencia legal con conocimiento local genuino. Cada caso lo llevo personalmente — sin delegar a juniors ni respuestas automáticas.",
+            "about.quote": '"Legal. Profesional. Sin burocracia innecesaria."',
+            "about.quoteAuthor": "— Mi filosofía de trabajo",
+            "about.value1.title": "Contacto directo",
+            "about.value1.text": "Hablas directamente conmigo. No con un equipo de ventas. No con un chatbot.",
+            "about.value2.title": "Proactiva",
+            "about.value2.text": "Anticipo los problemas antes de que se conviertan en emergencias.",
+            "about.value3.title": "Transparente",
+            "about.value3.text": "Honorarios claros. Sin costes ocultos. Propuestas siempre por escrito.",
+            "about.value4.title": "Especializada",
+            "about.value4.text": "Conocimiento profundo de las necesidades de expats y la comunidad rusohablante.",
+
+            "services.num": "◆ 02 · Servicios",
+            "services.title": 'Servicios <em>integrales</em> para expats.',
+            "services.sub": "Desde tu primer visado hasta la nacionalidad española — me encargo de cada detalle administrativo de tu vida en España.",
+            "services.1.num": "◆ 01 · Servicio principal",
+            "services.1.title": "Inmigración y Residencia",
+            "services.1.desc": "Servicios completos de visados y permisos de residencia en todas las categorías — trabajo, inversión, nómada digital, reagrupación familiar, no lucrativa, y solicitudes de nacionalidad española.",
+            "services.1.f1": "Solicitudes de visado",
+            "services.1.f2": "Renovaciones TIE",
+            "services.1.f3": "Golden visa",
+            "services.1.f4": "Nómada digital",
+            "services.1.f5": "Nacionalidad",
+            "services.1.f6": "Regularización extraordinaria",
+            "services.2.num": "◆ 02",
+            "services.2.title": "Autónomos y Fiscalidad",
+            "services.2.desc": "Alta completa como autónomo y cumplimiento fiscal continuo para profesionales expatriados.",
+            "services.2.f1": "Alta de autónomo",
+            "services.2.f2": "Declaraciones IRPF",
+            "services.2.f3": "Impuesto de no residentes",
+            "services.3.num": "◆ 03",
+            "services.3.title": "Inmobiliario y Sucesiones",
+            "services.3.desc": "Asesoramiento legal en compra de inmuebles, alquileres y casos de herencia internacional.",
+            "services.3.f1": "Asistencia en compra",
+            "services.3.f2": "Testamentos internacionales",
+            "services.3.f3": "Sucesión europea",
+            "services.4.num": "◆ 04",
+            "services.4.title": "Vehículos y Conducción",
+            "services.4.desc": "Importación de vehículos, transferencias de propiedad y canje de permisos extranjeros.",
+            "services.4.f1": "Matriculación de importación",
+            "services.4.f2": "Canje de permiso",
+            "services.4.f3": "Asistencia ITV",
+            "services.5.num": "◆ 05",
+            "services.5.title": "Empresas y Sociedades",
+            "services.5.desc": "Constitución de sociedades, licencias y apoyo administrativo continuo para emprendedores.",
+            "services.5.f1": "Constitución de SL",
+            "services.5.f2": "Licencias de actividad",
+            "services.5.f3": "Impuesto de sociedades",
+            "services.6.num": "◆ 06",
+            "services.6.title": "Familia y Vida Diaria",
+            "services.6.desc": "Asistencia en matrimonios, certificados de nacimiento, sanidad y asentamiento familiar.",
+            "services.6.f1": "Reagrupación familiar",
+            "services.6.f2": "Alta sanitaria",
+            "services.6.f3": "Empadronamiento",
+            "services.7.num": "◆ 07",
+            "services.7.title": "Gestión Administrativa General",
+            "services.7.desc": "Coordinación notarial, certificados digitales y respuesta a notificaciones oficiales.",
+            "services.7.f1": "Certificados digitales",
+            "services.7.f2": "Coordinación notarial",
+            "services.7.f3": "Recursos y multas",
+
+            "journey.num": "◆ 03 · Tu proceso",
+            "journey.title": 'De la primera llamada al <em>asentamiento completo.</em>',
+            "journey.sub": "Un proceso claro y probado que he perfeccionado durante 20 años ayudando a expats a reubicarse en España.",
+            "journey.step1.tag": "Paso 01",
+            "journey.step1.title": "Consulta inicial gratuita",
+            "journey.step1.text": "Hablamos de tu situación, objetivos y plazos. Evalúo tu elegibilidad y planteo la mejor vía — sin compromiso ni presión comercial.",
+            "journey.step1.duration": "⏱ 30-45 minutos",
+            "journey.step2.tag": "Paso 02",
+            "journey.step2.title": "Propuesta escrita y estrategia",
+            "journey.step2.text": "Recibes una propuesta detallada por escrito con la estrategia legal, documentos necesarios, plazos y honorarios transparentes. Tú decides antes de avanzar.",
+            "journey.step2.duration": "⏱ 2-5 días",
+            "journey.step3.tag": "Paso 03",
+            "journey.step3.title": "Preparación de documentos",
+            "journey.step3.text": "Recopilo, reviso y preparo toda la documentación requerida, incluyendo traducciones, apostillas y legalizaciones cuando proceda.",
+            "journey.step3.duration": "⏱ 1-3 semanas",
+            "journey.step4.tag": "Paso 04",
+            "journey.step4.title": "Presentación y seguimiento",
+            "journey.step4.text": "Presento tu solicitud electrónicamente, hago seguimiento de su estado y gestiono cualquier requerimiento oficial de información adicional.",
+            "journey.step4.duration": "⏱ 1-6 meses",
+            "journey.step5.tag": "Paso 05",
+            "journey.step5.title": "Aprobación e integración completa",
+            "journey.step5.text": "Una vez aprobado, te ayudo con la llegada, NIE/TIE, cuenta bancaria, empadronamiento y cualquier otra tarea de asentamiento — y quedo disponible para renovaciones, impuestos y vida en España.",
+            "journey.step5.duration": "⏱ Relación continua",
+
+            "testimonials.num": "◆ 04 · Historias de clientes",
+            "testimonials.title": 'Confianza de <em>expats de todo el mundo.</em>',
+            "testimonials.sub": "Historias reales de clientes de Rusia, Europa, América y otros lugares que hicieron de España su hogar con mi ayuda.",
+            "testimonials.1.text": '"Anastasia hizo que nuestra reubicación desde Moscú fuera totalmente fluida. Su conocimiento de los sistemas ruso y español, junto con su trato personal, nos ahorró meses de confusión. Los permisos de residencia se aprobaron en tiempo récord. No solo se encargó del papeleo — se convirtió en nuestra asesora de confianza en España."',
+            "testimonials.1.name": "Alexei y Katya",
+            "testimonials.1.role": "Reubicación familiar · Moscú → Marbella",
+            "testimonials.2.text": '"Como freelance de Londres, los requisitos fiscales españoles me parecían imposibles. Anastasia gestionó mi alta de autónomo y cada declaración trimestral a la perfección. Profesional, receptiva y clara en inglés."',
+            "testimonials.2.name": "James Wilson",
+            "testimonials.2.role": "Consultor freelance · Reino Unido",
+            "testimonials.3.text": '"Compramos una propiedad en Marbella como inversión pero no sabíamos nada de derecho sucesorio español. Anastasia nos lo explicó todo con claridad y estableció las estructuras adecuadas para proteger a nuestra familia."',
+            "testimonials.3.name": "Michael y Rachel",
+            "testimonials.3.role": "Inversores inmobiliarios · EE.UU.",
+            "testimonials.4.text": '"La visa de nómada digital parecía imposible hasta que encontré a Anastasia. Me guió en cada documento e incluso me ayudó con el empadronamiento. ¡Ahora vivo mi sueño en Málaga!"',
+            "testimonials.4.name": "Sophie Bauer",
+            "testimonials.4.role": "Nómada digital · Alemania",
+            "testimonials.5.text": '"Después de años navegando sola la burocracia española, encontré a Anastasia. Su conocimiento del sistema y trato personalizado marcaron toda la diferencia. ¡Totalmente recomendada!"',
+            "testimonials.5.name": "Laura Martínez",
+            "testimonials.5.role": "Renovación de residencia · Argentina",
+            "testimonials.6.text": '"Montar mi negocio en España era abrumador, pero Anastasia se encargó de todo — constitución de sociedad, licencias, impuestos. Su acompañamiento continuo es invaluable mientras crezco."',
+            "testimonials.6.name": "Peter van der Berg",
+            "testimonials.6.role": "Emprendedor · Países Bajos",
+
+            "languages.num": "◆ Servicio multilingüe",
+            "languages.title": 'Hablamos <em>tu idioma.</em>',
+            "languages.sub": "Experiencia real en tres idiomas — sin Google Translate ni malentendidos en temas legales.",
+            "languages.en": "Competencia profesional completa",
+            "languages.ru": "Nativo · Especializado en expats rusohablantes",
+            "languages.es": "Profesional · Jurídico y administrativo",
+
+            "pricing.num": "◆ 05 · Precios transparentes",
+            "pricing.title": 'Calcula el <em>coste de tu servicio.</em>',
+            "pricing.sub": "Usa mi calculadora para una estimación preliminar. El precio final siempre se confirma por escrito antes de iniciar cualquier trabajo.",
+            "pricing.formTitle": "Cuéntame sobre tu caso",
+            "pricing.formSub": "Obtén una estimación instantánea según tus necesidades.",
+            "pricing.serviceLabel": "Tipo de servicio",
+            "pricing.selectService": "Selecciona un servicio...",
+            "pricing.opt.residence": "Permiso de residencia (TIE)",
+            "pricing.opt.golden": "Golden Visa",
+            "pricing.opt.nomad": "Visa de nómada digital",
+            "pricing.opt.nonlucrative": "Visa no lucrativa",
+            "pricing.opt.freelance": "Alta de autónomo",
+            "pricing.opt.property": "Asistencia en compra de inmueble",
+            "pricing.opt.company": "Constitución de sociedad (SL)",
+            "pricing.opt.nationality": "Nacionalidad española",
+            "pricing.opt.succession": "Sucesión internacional",
+            "pricing.opt.family": "Reagrupación familiar",
+            "pricing.complexityLabel": "Complejidad",
+            "pricing.complexity.standard": "Estándar",
+            "pricing.complexity.complex": "Caso complejo",
+            "pricing.complexity.urgent": "Tramitación urgente",
+            "pricing.applicantsLabel": "Solicitantes",
+            "pricing.calculate": "Calcular estimación →",
+            "pricing.resultLabel": "◆ Honorarios estimados",
+            "pricing.defaultNote": "Solo honorarios profesionales. Las tasas e impuestos oficiales se facturan aparte.",
+            "pricing.default.1": "Selecciona un servicio arriba para ver la estimación",
+            "pricing.default.2": "Todos los precios incluyen preparación documental",
+            "pricing.default.3": "Tasas oficiales facturadas aparte",
+            "pricing.default.4": "Consulta inicial gratuita incluida",
+            "pricing.default.5": "Propuesta escrita antes de cualquier compromiso",
+            "pricing.note.residence": "Solicitud completa de permiso de residencia incluyendo revisión documental, presentación y seguimiento en la Oficina de Extranjería.",
+            "pricing.note.golden": "Permiso de residencia por Golden Visa basado en inversión — incluye asesoramiento en estructuración de inversión y todas las presentaciones.",
+            "pricing.note.nomad": "Visa de nómada digital para trabajadores remotos — incluye verificación laboral y asesoramiento en residencia fiscal.",
+            "pricing.note.nonlucrative": "Visa no lucrativa para jubilados y perceptores de rentas pasivas — revisión de documentación financiera incluida.",
+            "pricing.note.freelance": "Alta completa como autónomo: inscripción en Hacienda y Seguridad Social, primera declaración trimestral incluida.",
+            "pricing.note.property": "Revisión legal de la compra, asistencia contractual, coordinación del NIE y alta de suministros.",
+            "pricing.note.company": "Constitución de SL, NIF, Registro Mercantil y registros fiscales iniciales.",
+            "pricing.note.nationality": "Solicitud de nacionalidad española — preparación completa y presentación ante el Ministerio de Justicia.",
+            "pricing.note.succession": "Gestión de herencia internacional — coordinación transfronteriza, presentaciones españolas y transmisión de propiedad.",
+            "pricing.note.family": "Permiso de reagrupación familiar — preparación y presentación de documentación de apoyo.",
+            "pricing.result.1": "Honorarios: €",
+            "pricing.result.2": "Tasas e impuestos oficiales: facturados aparte",
+            "pricing.result.3": "Traducción y apostilla: si procede",
+            "pricing.result.4": "Consulta inicial gratuita incluida",
+            "pricing.result.5": "Propuesta escrita antes del compromiso",
+            "pricing.result.6": "Soporte continuo tras finalización",
+
+            "certs.num": "◆ 06 · Credenciales",
+            "certs.title": 'Colegiada, <em>asegurada</em>, de confianza.',
+            "certs.1.title": "Profesional colegiada",
+            "certs.1.text": "Gestora Administrativa Colegiada con colegiación oficial",
+            "certs.2.title": "Cumplimiento legal",
+            "certs.2.text": "Pleno cumplimiento del derecho administrativo y de extranjería español",
+            "certs.3.title": "Seguro profesional",
+            "certs.3.text": "Seguro de responsabilidad civil que cubre todos los servicios administrativos",
+            "certs.4.title": "Red profesional",
+            "certs.4.text": "Conectada con notarías, abogados y administraciones públicas",
+
+            "faq.num": "◆ 07 · Preguntas frecuentes",
+            "faq.title": '<em>Preguntas</em> comunes, respuestas claras.',
+            "faq.1.q": "¿La consulta inicial es realmente gratuita?",
+            "faq.1.a": "Sí, totalmente gratuita y sin compromiso. Dura 30-45 minutos y puede realizarse por teléfono, videollamada de WhatsApp o presencialmente en mi oficina de Málaga. El objetivo es entender tu situación, evaluar tu elegibilidad y plantear la mejor vía legal — para que puedas decidir con toda la información.",
+            "faq.2.q": "¿Trabajas con clientes fuera de Málaga?",
+            "faq.2.a": "Sí. La mayoría de los trámites de extranjería y administrativos españoles pueden gestionarse íntegramente online a través del registro electrónico oficial. Trabajo con clientes de toda España y con clientes internacionales que aún no han llegado. La presencia física solo se requiere para trámites específicos como la toma de huellas del TIE.",
+            "faq.3.q": "¿Cómo se comparan tus honorarios con los grandes despachos?",
+            "faq.3.a": "Generalmente un 30-50% más bajos que los grandes despachos porque mi modelo es ligero — trabajas directamente conmigo, la profesional colegiada que lleva tu caso, no con un abogado junior o un paralegal. Obtienes experiencia de nivel senior sin pagar gastos generales de oficina ni beneficios de socios.",
+            "faq.4.q": "¿Cuál es la diferencia entre un gestor y un abogado?",
+            "faq.4.a": 'Un "gestor administrativo colegiado" es un profesional administrativo licenciado con credenciales específicas reconocidas por el Estado para representar clientes ante las administraciones públicas españolas. Para la mayoría de trámites de extranjería, fiscales, de vehículos y societarios, un gestor es el profesional adecuado — y normalmente más rápido y asequible que un abogado. Para litigios o procedimientos judiciales necesitarías un abogado.',
+            "faq.5.q": "¿Puedes ayudar con el proceso de regularización extraordinaria?",
+            "faq.5.a": "Sí. La regularización extraordinaria es una oportunidad con plazo limitado para que migrantes que ya viven en España regularicen su situación. Estoy ayudando activamente a clientes en este proceso — requiere documentación y plazos específicos, así que recomiendo actuar con rapidez. Contáctame para una consulta sobre tu situación concreta.",
+            "faq.6.q": "¿Gestionas herencias internacionales?",
+            "faq.6.a": "Sí, es una de mis especialidades. La sucesión internacional implica interacciones complejas entre el derecho sucesorio español, los reglamentos europeos de sucesiones y las leyes del país de origen del causante. Coordino con profesionales de otras jurisdicciones cuando es necesario y gestiono la propiedad española, declaraciones fiscales y procedimientos sucesorios de principio a fin.",
+            "faq.7.q": "¿Con qué rapidez puedes responder a mis preguntas?",
+            "faq.7.a": "Los clientes con un caso activo reciben respuestas en 24 horas en días laborables, a menudo mucho más rápido. Para asuntos urgentes, WhatsApp es el mejor canal. Las nuevas consultas reciben respuesta en 48 horas. No uso chatbots automáticos — cada respuesta viene directamente de mí.",
+
+            "contact.num": "◆ 08 · Contacto",
+            "contact.title": '¿Listo para <em>empezar?</em>',
+            "contact.sub": "Reserva tu consulta gratuita hoy. Respondo personalmente a cada consulta.",
+            "contact.heading": 'Hablemos sobre <em>tu caso.</em>',
+            "contact.text": "Si estás planeando una mudanza, enfrentas un plazo o simplemente tienes preguntas — estoy aquí para ayudar. La primera consulta siempre es gratuita y confidencial.",
+            "contact.wa.title": "WhatsApp · Directo",
+            "contact.wa.sub": "Respuesta más rápida · ES / RU / EN",
+            "contact.phone.title": "Teléfono",
+            "contact.phone.sub": "Lun-Vie · 9:00-18:00 CET",
+            "contact.email.title": "Correo electrónico",
+            "contact.email.sub": "Respuesta en 48h",
+            "contact.waBtn": "💬 WhatsApp Anastasia",
+            "contact.formTitle": "Solicitar una consulta",
+            "contact.formSub": "Te responderé en 48 horas con una respuesta personalizada.",
+            "contact.form.name": "Nombre completo",
+            "contact.form.namePh": "Tu nombre",
+            "contact.form.nationality": "Nacionalidad",
+            "contact.form.nationalityPh": "País",
+            "contact.form.email": "Correo electrónico",
+            "contact.form.lang": "Idioma preferido",
+            "contact.form.langOpt1": "Inglés",
+            "contact.form.langOpt2": "Ruso",
+            "contact.form.langOpt3": "Español",
+            "contact.form.service": "Servicio necesario",
+            "contact.form.serviceOpt1": "Inmigración / Residencia",
+            "contact.form.serviceOpt2": "Autónomo / Fiscalidad",
+            "contact.form.serviceOpt3": "Inmobiliario / Sucesiones",
+            "contact.form.serviceOpt4": "Empresas / Sociedades",
+            "contact.form.serviceOpt5": "Otro",
+            "contact.form.case": "Cuéntame sobre tu caso",
+            "contact.form.casePh": "Breve descripción...",
+            "contact.form.submit": "Enviar solicitud →",
+            "contact.form.success": "¡Gracias! Responderé en 48 horas.",
+
+            "footer.brand": "Gestora Administrativa Colegiada con más de 20 años de experiencia. Servicios de inmigración, fiscales y administrativos para expats en España. Bilingüe ES / RU / EN.",
+            "footer.services.title": "◆ Servicios",
+            "footer.services.1": "Inmigración",
+            "footer.services.2": "Autónomos y Fiscalidad",
+            "footer.services.3": "Inmobiliario",
+            "footer.services.4": "Empresas",
+            "footer.services.5": "Sucesiones",
+            "footer.navigate.title": "◆ Navegación",
+            "footer.navigate.1": "Sobre mí",
+            "footer.navigate.2": "Proceso",
+            "footer.navigate.3": "Precios",
+            "footer.navigate.4": "FAQ",
+            "footer.navigate.5": "Contacto",
+            "footer.contact.title": "◆ Contacto",
+            "footer.contact.location": "Málaga, España",
+            "footer.copyright": "© 2026 Anastasia Kalentiev · Spain Expert. Todos los derechos reservados.",
+            "footer.license": "Gestora Administrativa Colegiada · Málaga"
+        }
+    };
+
+    // ═══════════════════════════════════════════════════════════
+    // SISTEMA DE TRADUCCIÓN
+    // ═══════════════════════════════════════════════════════════
+    let currentLang = localStorage.getItem('ak-lang') || 'en';
+
+    function setLanguage(lang) {
+        if (!translations[lang]) return;
+        currentLang = lang;
+        localStorage.setItem('ak-lang', lang);
+        document.documentElement.lang = lang;
+        document.title = lang === 'ru' 
+            ? 'Анастасия Калентьева · Spain Expert | Иммиграция и услуги для экспатов в Малаге'
+            : lang === 'es'
+            ? 'Anastasia Kalentiev · Spain Expert | Inmigración y servicios para expats en Málaga'
+            : 'Anastasia Kalentiev · Spain Expert | Immigration & Expat Services Málaga';
+
+        const t = translations[lang];
+
+        // Traducir elementos con data-i18n (textContent)
+        document.querySelectorAll('[data-i18n]').forEach(el => {
+            const key = el.getAttribute('data-i18n');
+            if (t[key] !== undefined) {
+                el.textContent = t[key];
+            }
+        });
+
+        // Traducir elementos con data-i18n-html (innerHTML)
+        document.querySelectorAll('[data-i18n-html]').forEach(el => {
+            const key = el.getAttribute('data-i18n-html');
+            if (t[key] !== undefined) {
+                el.innerHTML = t[key];
+            }
+        });
+
+        // Traducir placeholders
+        document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
+            const key = el.getAttribute('data-i18n-placeholder');
+            if (t[key] !== undefined) {
+                el.placeholder = t[key];
+            }
+        });
+
+        // Actualizar botones de idioma activos
+        document.querySelectorAll('.lang-btn').forEach(btn => {
+            btn.classList.toggle('active', btn.dataset.lang === lang);
+        });
+
+        // Resetear calculadora al cambiar idioma para que muestre textos correctos
+        const resultCard = document.getElementById('resultCard');
+        if (resultCard && resultCard.style.display === 'block') {
+            calculatePrice();
+        }
+    }
+
+    // Event listeners para botones de idioma
+    document.querySelectorAll('.lang-btn').forEach(btn => {
+        btn.addEventListener('click', () => setLanguage(btn.dataset.lang));
+    });
+
+    // ═══════════════════════════════════════════════════════════
+    // HEADER SCROLL
+    // ═══════════════════════════════════════════════════════════
+    const header = document.getElementById('header');
+    window.addEventListener('scroll', () => {
+        if (window.scrollY > 50) header.classList.add('scrolled');
+        else header.classList.remove('scrolled');
+    });
+
+    // ═══════════════════════════════════════════════════════════
+    // SMOOTH SCROLL
+    // ═══════════════════════════════════════════════════════════
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+            const id = this.getAttribute('href');
+            if (id === '#' || id.length < 2) return;
+            const target = document.querySelector(id);
+            if (target) {
+                e.preventDefault();
+                const y = target.getBoundingClientRect().top + window.pageYOffset - 80;
+                window.scrollTo({ top: y, behavior: 'smooth' });
+            }
+        });
+    });
+
+    // ═══════════════════════════════════════════════════════════
+    // CALCULADORA DE PRECIOS
+    // ═══════════════════════════════════════════════════════════
+    function calculatePrice() {
+        const serviceType = document.getElementById('serviceType').value;
+        const complexity = document.getElementById('complexity').value;
+        const applicants = parseInt(document.getElementById('applicants').value) || 1;
+        const t = translations[currentLang];
+
+        if (!serviceType) {
+            alert(currentLang === 'ru' ? 'Пожалуйста, выберите услугу' : 
+                  currentLang === 'es' ? 'Por favor, selecciona un servicio' : 
+                  'Please select a service type');
+            return;
+        }
+
+        const basePrices = {
+            'residence': 900, 'golden': 2500, 'nomad': 1400,
+            'nonlucrative': 1200, 'freelance': 700, 'property': 1500,
+            'company': 1800, 'nationality': 1100, 'succession': 2200, 'family': 950
+        };
+
+        const complexityMultipliers = { 'standard': 1, 'complex': 1.5, 'urgent': 2 };
+
+        const basePrice = basePrices[serviceType] || 0;
+        const multiplier = complexityMultipliers[complexity] || 1;
+        const applicantMultiplier = 1 + (applicants - 1) * 0.35;
+        const totalPrice = Math.round(basePrice * multiplier * applicantMultiplier);
+
+        const resultCard = document.getElementById('resultCard');
+        const resultPrice = document.getElementById('resultPrice');
+        const resultNote = document.getElementById('resultNote');
+        const resultFeatures = document.getElementById('resultFeatures');
+
+        resultCard.style.display = 'block';
+        resultPrice.textContent = `€${totalPrice.toLocaleString()}`;
+        resultNote.textContent = t[`pricing.note.${serviceType}`] || t.pricing.defaultNote;
+
+        resultFeatures.innerHTML = `
+            <li>${t['pricing.result.1']}${totalPrice.toLocaleString()}</li>
+            <li>${t['pricing.result.2']}</li>
+            <li>${t['pricing.result.3']}</li>
+            <li>${t['pricing.result.4']}</li>
+            <li>${t['pricing.result.5']}</li>
+            <li>${t['pricing.result.6']}</li>
+        `;
+    }
+
+    // ═══════════════════════════════════════════════════════════
+    // FAQ TOGGLE
+    // ═══════════════════════════════════════════════════════════
+    function toggleFaq(el) {
+        const item = el.parentElement;
+        const wasActive = item.classList.contains('active');
+        document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('active'));
+        if (!wasActive) item.classList.add('active');
+    }
+
+    // ═══════════════════════════════════════════════════════════
+    // REVEAL ANIMATIONS
+    // ═══════════════════════════════════════════════════════════
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach((e, i) => {
+            if (e.isIntersecting) {
+                setTimeout(() => e.target.classList.add('visible'), i * 40);
+                observer.unobserve(e.target);
+            }
+        });
+    }, { threshold: 0.1, rootMargin: '0px 0px -60px 0px' });
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    // ═══════════════════════════════════════════════════════════
+    // INICIALIZACIÓN - aplicar idioma guardado al cargar
+    // ═══════════════════════════════════════════════════════════
+    document.addEventListener('DOMContentLoaded', () => {
+        setLanguage(currentLang);
+    });
+
+    // Aplicar inmediatamente también (por si el DOM ya está listo)
+    setLanguage(currentLang);
+    </script>
+</body>
+</html>
